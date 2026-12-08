@@ -3,7 +3,6 @@ import Logo from "./Logo.astro";
 import { site, addressLine } from "../data/site";
 const year = 2026;
 const cols = [
-  ["Vakpati", [["Overview", "/vakpati/"], ["AI Research", "/vakpati/#ai-research"], ["All sections", "/vakpati/#case-diary"], ...(site.playUrl ? [["Get the Android app", site.playUrl]] : [])]],
   ["Legal", [["Privacy Policy", "/legal/privacy/"], ["Terms of Service", "/legal/terms/"], ["Refund and Cancellation", "/legal/refunds/"], ["Shipping and Delivery", "/legal/delivery/"], ["Delete your account", "/legal/account-deletion/"], ["Disclaimer", "/legal/disclaimer/"]]],
 ] as const;
 const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin && `CIN ${site.cin}`, site.gstin && `GSTIN ${site.gstin}`].filter(Boolean).join(" · ") : `© ${year} Vakpati Labs. All rights reserved.`;
@@ -16,10 +15,6 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
         <p class="f-meaning"><span lang="hi" class="deva">वाक्पति</span>: the Lord of Speech</p>
         <p><strong>Vakpati - 24x7 Law Office.</strong><br><span lang="hi" class="deva">वकील का हर पल का साथी</span></p>
         <p>Legal technology from India, built with practising advocates.</p>
-        <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
-        <p>Vakpati Labs, {addressLine}</p>
-        {site.phone && <p><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></p>}
-        {site.whatsapp && <p><a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener">WhatsApp: {site.whatsapp}</a></p>}
       </div>
       <nav id="footer-nav" aria-label="Footer" class="f-cols">
         {cols.map(([h, links]) => (
@@ -31,6 +26,12 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
       </nav>
     </div>
     <div class="f-bottom">
+      <p class="f-contact">
+        <a href={`mailto:${site.email}`} aria-label={`Email ${site.email}`}><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{site.email}</span></a>
+        <span class="f-item"><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Vakpati Labs, {addressLine}</span></span>
+        {site.phone && <a href={`tel:${site.phone.replace(/\s/g, "")}`}><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 4h2.6l1.3 4-1.8 1.2a11 11 0 005.1 5.1l1.2-1.8 4 1.3v2.6A2 2 0 0117 19 13 13 0 015 7a2 2 0 011.6-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>{site.phone}</span></a>}
+        {site.whatsapp && <a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener" aria-label={`WhatsApp ${site.whatsapp}`}><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 8.2c.3-.3.7-.3.9 0l.9 1.6c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.6.9c.3.2.3.6 0 .9l-.7.7c-.6.6-1.6.7-2.4.3a8.6 8.6 0 01-4-4c-.4-.8-.3-1.8.3-2.4z" fill="currentColor"/></svg><span>{site.whatsapp}</span></a>}
+      </p>
       <p>{legalBits}</p>
     </div>
   </div>
@@ -52,4 +53,8 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
   .f-bottom { margin-top: var(--s7); padding-top: var(--s5); border-top: 1px solid var(--border); display: grid; gap: var(--s2); color: var(--muted); }
   .f-bottom p { max-width: 90ch; }
   .f-bottom a { color: var(--muted); text-decoration: underline; }
+  .f-contact { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.5rem; font-weight: 600; color: var(--ink); max-width: none !important; }
+  .f-contact a, .f-contact .f-item { display: inline-flex; align-items: center; gap: .4rem; color: var(--ink); text-decoration: none; font-weight: 600; }
+  .f-contact a:hover { color: var(--link); text-decoration: underline; }
+  .f-contact .ci { width: 1.05rem; height: 1.05rem; flex: none; color: var(--gold-text); }
 </style>
