@@ -12,6 +12,7 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
     <div class="f-grid">
       <div class="f-brand">
         <img src="/logo-lockup.svg" width="169" height="36" alt="Vakpati Labs" />
+        <p class="f-meaning"><span lang="hi" class="deva">वाक्पति</span>: the Lord of Speech</p>
         <p><strong>Vakpati - 24x7 Law Office.</strong> <span lang="hi" class="deva">वकील का हर पल का साथी</span></p>
         <p>Legal technology from India, built with practising advocates.</p>
         <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
@@ -38,6 +39,8 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
   .f-grid { display: grid; gap: var(--s7); }
   @media (min-width: 64em) { .f-grid { grid-template-columns: 1.4fr 3fr; } }
   .f-brand p { margin-top: var(--s3); max-width: 30ch; }
+  .f-brand .f-meaning { margin-top: var(--s2); font-size: var(--t-xs); color: var(--muted); }
+  .f-meaning .deva { font-size: .9375rem; color: var(--gold-text); }
   .f-brand img { height: 36px; width: auto; }
   .f-cols { display: grid; gap: var(--s6); }
   @media (min-width: 45em) { .f-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
