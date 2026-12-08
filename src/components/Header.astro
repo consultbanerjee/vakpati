@@ -10,7 +10,7 @@ const L = (en: string, hi: string) => `<span class="l-en">${en}</span><span clas
 <input type="checkbox" id="lang-bh" class="lang-cb" aria-label="Show menu in Hindi (भा)" />
 <header class="site-header">
   <div class="container bar">
-    <div class="brand"><Logo /><span class="name-hi" lang="hi" aria-hidden="true"><span class="sep">|</span>वाक्पति</span><label for="lang-bh" class="lang-tg" title="English | भारतीय"><span class="t-en">EN</span><span class="t-hi" lang="hi">भा</span></label></div>
+    <div class="brand"><Logo /><label for="lang-bh" class="lang-tg" title="English | भारतीय"><span class="t-en">EN</span><span class="t-hi" lang="hi">भा</span></label></div>
     <nav class="nav-desktop" aria-label="Primary">
       <ul class="plain nav-list">
         {nav.map(([n, hi, h]) => <li><a class="nav-item" href={h} aria-current={path === h ? "page" : undefined} set:html={L(n, hi)} /></li>)}
