@@ -30,7 +30,8 @@ const office = { "@type": "ProfessionalService", "@id": `${site.url}/#office`, n
       <div class="stack">
         <div class="card"><div class="icon-row"><Icon name="mail" /><h2 class="h3">Write to us</h2></div><p><a href={`mailto:${site.email}`}>{site.email}</a></p><p class="small">For sales, support and everything else.</p></div>
         <div class="card"><div class="icon-row"><Icon name="pin" /><h2 class="h3">Office</h2></div><p>Vakpati Labs, {addressLine}</p><p class="small">Visits by appointment.</p></div>
-        {site.phone && <div class="card"><div class="icon-row"><Icon name="chat" /><h2 class="h3">Phone / WhatsApp</h2></div><p><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></p></div>}
+        {site.whatsapp && <div class="card"><div class="icon-row"><Icon name="chat" /><h2 class="h3">WhatsApp</h2></div><p><a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener">{site.whatsapp}</a></p><p class="small">Messages only - no calls.</p></div>}
+        {site.phone && <div class="card"><div class="icon-row"><Icon name="chat" /><h2 class="h3">Phone</h2></div><p><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></p></div>}
         <div class="card"><h2 class="h3">Already a customer?</h2><p class="mt-4"><a class="link-arrow" href={site.loginUrl} rel="noopener">Log in <Icon name="arrow-right" /></a></p><p class="mt-4"><a class="link-arrow" href="/legal/account-deletion/">Delete your account <Icon name="arrow-right" /></a></p></div>
       </div>
     </div>
