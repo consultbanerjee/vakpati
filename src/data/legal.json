@@ -1,7 +1,7 @@
 {
  "privacy": {
   "title": "Privacy Policy",
-  "intro": "This policy explains what personal data Vakpati Labs collects, why, how long we keep it, who we share it with and what rights you have. It covers the website vakpatilabs.com and our Services, including the Vakpati web application and Android app and its sections, such as Medha (AI research) and Sampark (chat). It is published under the Information Technology Act, 2000 and the rules made under it, and the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;).",
+  "intro": "This policy explains what personal data Vakpati Labs collects, why, how long we keep it, who we share it with and what rights you have. It covers the website vakpatilabs.com and our Services, including the Vakpati web application and Android app and all their features. It is published under the Information Technology Act, 2000 and the rules made under it, and the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;).",
   "sections": [
    {
     "n": "1",
@@ -18,7 +18,7 @@
    {
     "n": "3",
     "title": "What we collect",
-    "html": "<ul>\n<li><em>Account details:</em> name, email address, phone number, firm or chamber name, role, city and login credentials.</li>\n<li><em>Billing details:</em> billing name and address, GSTIN if you give it, plan, invoices and payment status. Payments are handled by our payment gateway; we do not receive or store your full card number, CVV, UPI PIN or net-banking password.</li>\n<li><em>Content you put into the Services:</em> matters, parties, dates, diary entries, documents, drafts, invoices, messages and the questions you ask Medha.</li>\n<li><em>Usage and device data:</em> IP address, device and browser type, pages or screens used, dates and times, and error and security logs.</li>\n<li><em>Communications:</em> emails and messages you send us, and our replies.</li>\n<li><em>Court data:</em> case numbers you link, and public court records fetched for them.\nWe do not ask for, and do not store, your court e-filing passwords.</li>\n</ul>\n",
+    "html": "<ul>\n<li><em>Account details:</em> name, email address, phone number, firm or chamber name, role, city and login credentials.</li>\n<li><em>Billing details:</em> billing name and address, GSTIN if you give it, plan, invoices and payment status. Payments are handled by our payment gateway; we do not receive or store your full card number, CVV, UPI PIN or net-banking password.</li>\n<li><em>Content you put into the Services:</em> matters, parties, dates, diary entries, documents, drafts, invoices, messages and the questions you ask the AI research feature.</li>\n<li><em>Usage and device data:</em> IP address, device and browser type, pages or screens used, dates and times, and error and security logs.</li>\n<li><em>Communications:</em> emails and messages you send us, and our replies.</li>\n<li><em>Court data:</em> case numbers you link, and public court records fetched for them.\nWe do not ask for, and do not store, your court e-filing passwords.</li>\n</ul>\n",
     "id": "what-we-collect"
    },
    {
@@ -48,7 +48,7 @@
    {
     "n": "8",
     "title": "AI features",
-    "html": "<p>When you use Medha or the drafting features, the text needed for that request (your question and the relevant passages or documents) is sent to our AI model provider to generate the response. Do not put more personal data into a prompt than the task needs. AI output can be wrong and must be checked by a qualified advocate.</p>\n",
+    "html": "<p>When you use the AI research or drafting features, the text needed for that request (your question and the relevant passages or documents) is sent to our AI model provider to generate the response. Do not put more personal data into a prompt than the task needs. AI output can be wrong and must be checked by a qualified advocate.</p>\n",
     "id": "ai-features"
    },
    {
@@ -109,7 +109,7 @@
  },
  "terms": {
   "title": "Terms of Service",
-  "intro": "These terms are an agreement between you and Vakpati Labs. They apply when you visit vakpatilabs.com or use Vakpati, including Medha and Sampark (the &quot;Services&quot;). By creating an account, starting a trial, paying for a plan or using the Services, you accept these terms. If you accept them for a firm, you confirm that you have authority to do so, and &quot;you&quot; includes that firm. These terms are an electronic record under the Information Technology Act, 2000 and need no physical signature.",
+  "intro": "These terms are an agreement between you and Vakpati Labs. They apply when you visit vakpatilabs.com or use Vakpati (the &quot;Services&quot;). By creating an account, starting a trial, paying for a plan or using the Services, you accept these terms. If you accept them for a firm, you confirm that you have authority to do so, and &quot;you&quot; includes that firm. These terms are an electronic record under the Information Technology Act, 2000 and need no physical signature.",
   "sections": [
    {
     "n": "1",
@@ -180,7 +180,7 @@
    {
     "n": "12",
     "title": "AI features",
-    "html": "<p>Medha and the drafting features produce output automatically. Output may be inaccurate, incomplete or out of date; a citation may be wrong; an overruling check may miss a later judgment. AI output is not legal advice. You must review and verify all output, and read the judgments relied on, before using it. You are responsible for how you use it.</p>\n",
+    "html": "<p>The AI research and drafting features of Vakpati produce output automatically. Output may be inaccurate, incomplete or out of date; a citation may be wrong; an overruling check may miss a later judgment. AI output is not legal advice. You must review and verify all output, and read the judgments relied on, before using it. You are responsible for how you use it.</p>\n",
     "id": "ai-features"
    },
    {
@@ -204,7 +204,7 @@
    {
     "n": "16",
     "title": "Our intellectual property",
-    "html": "<p>The Services, including software, design, text and the names and logos &quot;Vakpati&quot;, &quot;Medha&quot;, &quot;Sampark&quot; and &quot;Vakpati Labs&quot;, belong to Vakpati Labs or its licensors. We give you a limited, non-exclusive, non-transferable right to use the Services during your plan. You may not copy, modify, reverse-engineer or sub-license them except as the law allows. If you send us suggestions, we may use them without obligation.</p>\n",
+    "html": "<p>The Services, including software, design, text and the names and logos &quot;Vakpati&quot; and &quot;Vakpati Labs&quot;, belong to Vakpati Labs or its licensors. We give you a limited, non-exclusive, non-transferable right to use the Services during your plan. You may not copy, modify, reverse-engineer or sub-license them except as the law allows. If you send us suggestions, we may use them without obligation.</p>\n",
     "id": "our-intellectual-property"
    },
    {
@@ -391,18 +391,18 @@
  },
  "account-deletion": {
   "title": "Delete your account and data",
-  "intro": "This page explains how to delete your account and data in the apps and services of <strong>Vakpati Labs</strong>: <strong>Vakpati</strong> (web and Android), including <strong>Sampark</strong>. You do not need to install or open the app to make a request.",
+  "intro": "This page explains how to delete your account and data in the apps and services of <strong>Vakpati Labs</strong>: <strong>Vakpati</strong> (web and Android). You do not need to install or open the app to make a request.",
   "sections": [
    {
     "n": "1",
     "title": "How to request deletion",
-    "html": "<ol>\n<li>Send an email to <strong><a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a></strong> from the email address registered on your account. <a class=\"btn btn-primary btn-inline\" href=\"mailto:info@vakpatilabs.com?subject=Account%20deletion%20request&body=Registered%20email%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0AProduct%20(Vakpati%20or%20Sampark)%3A%20%0D%0ADelete%20(whole%20account%20or%20specific%20data)%3A%20%0D%0A\">Email a deletion request</a></li>\n<li>Use the subject <strong>&quot;Account deletion request&quot;</strong> and tell us your firm or chamber name and which product you use.</li>\n<li>We confirm that the request is yours, by replying to your registered email address.</li>\n<li>We delete the account and confirm by email when it is done.</li>\n</ol>\n<p>If the app shows a &quot;Delete account&quot; option in Settings, you can use that instead; the result is the same.</p>\n",
+    "html": "<ol>\n<li>Send an email to <strong><a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a></strong> from the email address registered on your account. <a class=\"btn btn-primary btn-inline\" href=\"mailto:info@vakpatilabs.com?subject=Account%20deletion%20request&body=Registered%20email%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0ADelete%20(whole%20account%20or%20specific%20data)%3A%20%0D%0A\">Email a deletion request</a></li>\n<li>Use the subject <strong>&quot;Account deletion request&quot;</strong> and tell us your firm or chamber name and which product you use.</li>\n<li>We confirm that the request is yours, by replying to your registered email address.</li>\n<li>We delete the account and confirm by email when it is done.</li>\n</ol>\n<p>If the app shows a &quot;Delete account&quot; option in Settings, you can use that instead; the result is the same.</p>\n",
     "id": "how-to-request-deletion"
    },
    {
     "n": "2",
     "title": "What is deleted",
-    "html": "<p>Your user profile and login; your firm&#39;s workspace, including matters, parties, diary entries, tasks, drafts and invoices you created; messages; Medha questions and answers; stored tokens that connect third-party services; and your notification settings.</p>\n",
+    "html": "<p>Your user profile and login; your firm&#39;s workspace, including matters, parties, diary entries, tasks, drafts and invoices you created; messages; AI research questions and answers; stored tokens that connect third-party services; and your notification settings.</p>\n",
     "id": "what-is-deleted"
    },
    {
@@ -462,7 +462,7 @@
    {
     "n": "3",
     "title": "AI output must be verified",
-    "html": "<p>Medha and the drafting features generate text automatically. The output may be inaccurate, incomplete or out of date, may cite a judgment wrongly, and may fail to notice that a judgment has been overruled, modified or distinguished. It is a starting point for a qualified advocate, who must read the sources and verify every proposition, citation and draft before relying on it or filing it.</p>\n",
+    "html": "<p>The AI research and drafting features of Vakpati generate text automatically. The output may be inaccurate, incomplete or out of date, may cite a judgment wrongly, and may fail to notice that a judgment has been overruled, modified or distinguished. It is a starting point for a qualified advocate, who must read the sources and verify every proposition, citation and draft before relying on it or filing it.</p>\n",
     "id": "ai-output-must-be-verified"
    },
    {
