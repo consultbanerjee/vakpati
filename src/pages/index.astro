@@ -15,14 +15,15 @@ const pillars = [
   ["eye", "Nothing happens unseen", "A full audit trail, and no court passwords stored."],
 ];
 ---
-<BaseLayout title="Vakpati — The complete virtual law office for Indian advocates" description="One software in place of ten. Case diary, judgments, AI research, drafting, email, appointments, payments, accounts, documents and chat for Indian advocates." extraLd={[vakpatiLd]}>
+<BaseLayout title="Vakpati — 24x7 Law Office for Indian advocates" description="One software in place of ten. Case diary, judgments, AI research, drafting, email, appointments, payments, accounts, documents and chat for Indian advocates." extraLd={[vakpatiLd]}>
   <section class="hero">
     <Orbit />
     <div class="container split">
       <div class="hero-text">
         <p class="eyebrow"><span lang="hi" class="deva">वाक्पति</span><span>· Vakpati</span></p>
-        <h1 class="hero-h1">Your whole law office. <mark class="hl">One software.</mark></h1>
-        <p class="lead">Vakpati keeps your court diary, researches, drafts, answers your clients, collects your fees and keeps your accounts. It works round the clock and goes wherever you go.</p>
+        <h1 class="hero-h1">Vakpati. <mark class="hl">Your 24x7 Law Office.</mark></h1>
+        <p class="hero-hi deva" lang="hi">वकील का हर पल का साथी</p>
+        <p class="lead">Wherever you go, your office goes with you. Tireless, it keeps you ahead, always.</p>
         <div class="actions">
           <a class="btn btn-primary" href="/contact/#demo">Book a demo <Icon name="arrow-right" /></a>
           <a class="btn btn-secondary" href="/vakpati/">Explore Vakpati</a>
@@ -138,5 +139,6 @@ const pillars = [
   <CtaBand secondary={{ label: "Contact for price", href: "/contact/#demo" }} />
 </BaseLayout>
 <style>
+  .hero-hi { margin-top: var(--s3); font-size: clamp(1.25rem, 1.1rem + .8vw, 1.75rem); font-weight: 600; color: var(--gold-text); }
   .tagline-b { font-weight: 600; color: var(--ink); margin-top: var(--s2); }
 </style>
