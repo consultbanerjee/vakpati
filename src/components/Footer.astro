@@ -17,6 +17,7 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
         <p><a href={`mailto:${site.email}`}>{site.email}</a></p>
         <p>Vakpati Labs, {addressLine}</p>
         {site.phone && <p><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></p>}
+        {site.whatsapp && <p><a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener">WhatsApp: {site.whatsapp}</a></p>}
       </div>
       <nav id="footer-nav" aria-label="Footer" class="f-cols">
         {cols.map(([h, links]) => (
