@@ -1,0 +1,142 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SectionHead from "../../components/SectionHead.astro";
+import ProductHero from "../../components/ProductHero.astro";
+import Cards from "../../components/Cards.astro";
+import Icon from "../../components/Icon.astro";
+import Pill from "../../components/Pill.astro";
+import Mock from "../../components/Mock.astro";
+import Faq from "../../components/Faq.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { stats, statsNote } from "../../data/stats";
+import { plans, inr } from "../../data/pricing";
+import { faqLd, eofficeLd } from "../../data/ld";
+const modules = [
+  ["calendar", "Cause list and next dates", "Daily lists matched to your cases and grouped by bench. The next date updates when the court record changes."],
+  ["folder", "Case management", "Matters, parties, forums, stages, tasks and files. Soft delete with restore, and a full audit trail."],
+  ["book", "Case diary", "A running timeline of office, paper and court entries, with a reply-period clock for notices. Drag to reorder."],
+  ["pen", "AI drafting desk", "Drafts from the documents in the client's folder, in court-wise formats. The petition as one PDF; annexures as separate PDFs in date order."],
+  ["search", "Judgment search", "A private library of Indian judgments: full-text search, a Landmark tab and an overruling check."],
+  ["receipt", "GST invoicing and billing", "GST invoices as PDF, TDS, retainers, time and billing, receipts and bank reconciliation, emailed with the PDF attached."],
+  ["chat", "WhatsApp and email", "Alerts, reminders and documents, with one inbox for the office."],
+  ["users", "Client portal", "Clients see their matters, dates, documents and invoices. You choose what they see."],
+  ["layers", "Filing forums and filing prep", "A catalogue of forums with their rules. Papers are merged into one filing set with index, bookmarks and page numbers, sized to the forum's limit."],
+];
+const pillars = [
+  ["shield", "Hosted in India", "eOffice's servers and nightly backups are in India; your documents stay in your firm's own Google Drive."],
+  ["lock", "Separate firms, separate data", "Each firm is walled off from every other, with role-based access inside the firm."],
+  ["eye", "Nothing happens unseen", "A full audit trail, and no court passwords stored."],
+];
+const roadmap = ["HR and payroll", "HSN/SAC codes on invoices", "DPDP Act 2023 privacy-request tools", "Notification preferences", "Your own web address", "Self sign-up and a status page"];
+const faq = [
+  { q: "Who built eOffice?", a: "Vakpati Labs, working with practising advocates of the Calcutta High Court and the Supreme Court. Vakpati Labs is a software company; it is not a law firm." },
+  { q: "Which courts are covered?", a: "Today the forum catalogue covers 18 courts and tribunals in West Bengal, and the judgment library starts with the Supreme Court and the Calcutta High Court. More courts are on our roadmap. If you practise elsewhere, write to us and we will tell you plainly what works for you today." },
+  { q: "Is there a free trial?", a: "Yes. Every plan starts with a 7-day free trial. Book a demo and we will set it up." },
+  { q: "Can the portal carry my firm's name and logo?", a: "Yes. Your logo, colours and letterhead are part of the Firm plan. A fully white-label name and look is part of Enterprise." },
+  { q: "Do you file in court for me?", a: "No. Filing is done by the advocate, in the advocate's own signed-in session. eOffice prepares the filing set; it does not file, and Vakpati Labs does not practise law." },
+  { q: "How are court dates fetched?", a: "From the public court record. Linked matters are checked every night, with fresh checks for dates that look stale. We never ask for or store your court passwords. Always confirm dates against the official cause list." },
+  { q: "Can I move my existing records in?", a: "Write to us before you start. We will look at what you have and tell you what can be brought in and how." },
+  { q: "Is there an Android app?", a: "An Android app is being readied for Google Play. Until it is listed, eOffice works in the browser on your phone." },
+  { q: "How do I cancel?", a: "Any time, by writing to us from your registered email. Monthly plans run to the end of the month you have paid for. See the <a href=\"/legal/refunds/\">Refund and Cancellation Policy</a> for yearly plans." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Products", href: "/products/" }, { name: "eOffice" }];
+---
+<BaseLayout title="eOffice by Vakpati Labs — Law office software" description="Cause list sync, case diary, drafting, judgment library, GST billing and a client portal for Indian advocates. 7-day free trial. From ₹499 a month." crumbs={crumbs} extraLd={[eofficeLd, faqLd("/products/eoffice/", faq)]}>
+  <ProductHero eyebrow="eOffice by Vakpati Labs" status="live" line="7-day free trial · Hosted in India · Your firm's own branding">
+    <h1 slot="h1">The whole law office, <mark class="hl">in one screen.</mark></h1>
+    <p slot="lead" class="lead">Cause list and hearing dates that keep themselves current. A case diary your juniors will actually use. Drafting help, a judgment library, GST billing and a portal your clients can log into. Built with practising advocates who file in these courts every week.</p>
+    <Mock kind="desk" />
+  </ProductHero>
+
+  <section class="section bg-surface" aria-labelledby="nums">
+    <div class="container">
+      <h2 id="nums" class="sr-only">eOffice in numbers</h2>
+      <dl class="stats">{stats.map((s) => <div><dt>{s.value}</dt><dd>{s.label}</dd></div>)}</dl>
+      <p class="small stats-note">{statsNote}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="Modules" title="Built around how a court practice really runs." lead="Every module talks to the others. A hearing date flows into the diary, the calendar, the client's WhatsApp and the invoice, without anyone typing it twice." />
+      <Cards items={modules} />
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container split">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <h2 class="sub">Hearing dates that keep themselves current.</h2>
+        <p class="mt-4">Link a matter once. eOffice checks it every night and looks again at dates that seem stale. New orders are saved to the client's folder with a summary, alerts go out on WhatsApp, and everything sits in one calendar view.</p>
+        <p class="small mt-4">Court data comes from public court records and can be late or incomplete. Always confirm against the court's official cause list.</p>
+      </div>
+      <Mock kind="causelist" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split rev">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <h2 class="sub">Draft faster, file cleaner.</h2>
+        <p class="mt-4">The drafting desk reads the client's documents and follows the format you have saved for each court. Download as Word or PDF, or send by email or WhatsApp. Annexures are numbered, and filing prep keeps the set within the forum's size limit.</p>
+        <p class="small mt-4">Drafts are a starting point. The advocate reads, corrects and signs every filing.</p>
+      </div>
+      <Mock kind="docs" />
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container split">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <h2 class="sub">Judgment search that skips the noise.</h2>
+        <p class="mt-4">Only final, reasoned judgments: no adjournments, no default dismissals. Search by phrase, party, judge, citation or statute. A Landmark tab, a clean reading view, and Indian courts only, with the same tribunal searched first.</p>
+        <p class="mt-5"><a class="link-arrow" href="/products/judgment-search/">More about Judgment Search <Icon name="arrow-right" /></a></p>
+      </div>
+      <Mock kind="search" />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="Security and trust" title="How we protect your practice." />
+      <Cards items={pillars} />
+      <p class="mt-6"><a class="link-arrow" href="/security/">Read the security page <Icon name="arrow-right" /></a></p>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="Pricing" title="Simple plans, in rupees." />
+      <div class="plans">
+        {plans.map((p) => (
+          <div class="card plan">
+            <h3 class="pname">{p.name}</h3>
+            <p class="for">{p.for}</p>
+            <p class="price">{p.monthly ? <><span class="amt"><span class="inr">₹</span>{inr(p.monthly)}</span><span class="per">/ month + GST</span></> : <span class="amt">Let's talk</span>}</p>
+            <p class="small mt-4">{p.users} · {p.storage}</p>
+          </div>
+        ))}
+      </div>
+      <p class="mt-6">Yearly billing gives two months free. No per-case charges.</p>
+      <div class="actions"><a class="btn btn-secondary" href="/pricing/">Compare plans</a></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="Roadmap" title="Not in the product today." lead="We would rather tell you now than surprise you later." />
+      <ul class="plain grid grid-3">{roadmap.map((r) => <li class="card"><Pill status="roadmap" /><h3 class="mt-4">{r}</h3></li>)}</ul>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Questions advocates ask" />
+      <Faq items={faq} name="faq-eoffice" />
+    </div>
+  </section>
+  <CtaBand />
+</BaseLayout>

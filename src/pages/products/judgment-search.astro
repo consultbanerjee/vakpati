@@ -1,0 +1,65 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SectionHead from "../../components/SectionHead.astro";
+import ProductHero from "../../components/ProductHero.astro";
+import Cards from "../../components/Cards.astro";
+import Mock from "../../components/Mock.astro";
+import Faq from "../../components/Faq.astro";
+import CtaBand from "../../components/CtaBand.astro";
+import { faqLd, appLd } from "../../data/ld";
+const desc = "Full-text and meaning-based search of 3 lakh+ Indian judgments, Supreme Court and Calcutta High Court first. Updated daily.";
+const feats = [
+  ["search", "By phrase, party, judge, citation or statute", "The ways advocates actually look for a case."],
+  ["chat", "By meaning", "Describe the point of law; find judgments that deal with it even when the words differ."],
+  ["check", "Final judgments only", "No adjournments, no dismissals for default, no daily orders."],
+  ["book", "Landmark tab", "Landmark Supreme Court judgments, indexed separately."],
+  ["alert", "Overruling check", "See when a later judgment has overruled the one you are reading."],
+  ["eye", "A clean reading view", "Court, case number, date, parties and bench, then the judgment, set for long reading."],
+];
+const faq = [
+  { q: "Which courts are in the library?", a: "The Supreme Court of India and the Calcutta High Court first. More courts are being added." },
+  { q: "How current is it?", a: "The library is updated daily." },
+  { q: "What is left out?", a: "Adjournments, dismissals for default or non-appearance and plain daily orders. The library keeps final, reasoned judgments." },
+  { q: "Can I use it without eOffice?", a: "Not yet. It is part of eOffice today; a standalone version is coming soon." },
+  { q: "Can I rely on the overruling check?", a: "Treat it as a prompt, not a certificate. It is automated and can miss a later judgment. Check the current position before you cite." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Products", href: "/products/" }, { name: "Judgment Search" }];
+---
+<BaseLayout title="Indian judgment search — 3 lakh+ judgments" description={desc} crumbs={crumbs} extraLd={[appLd("judgment-search", "Judgment Search by Vakpati Labs", desc + " Available inside eOffice."), faqLd("/products/judgment-search/", faq)]}>
+  <ProductHero eyebrow="Judgment Search" status="liveIn" line="Part of eOffice today · Standalone version coming soon">
+    <h1 slot="h1">Find the judgment, <mark class="hl">not the noise.</mark></h1>
+    <p slot="lead" class="lead">{desc}</p>
+    <Mock kind="search" />
+  </ProductHero>
+  <section class="section bg-surface" aria-labelledby="nums">
+    <div class="container">
+      <h2 id="nums" class="sr-only">Judgment Search in numbers</h2>
+      <dl class="stats" style="--cols:3"><div><dt>3 lakh+</dt><dd>Indian judgments in the library</dd></div><div><dt>64</dt><dd>landmark Supreme Court judgments indexed</dd></div><div><dt>Daily</dt><dd>updates to the library</dd></div></dl>
+      <p class="small stats-note">Figures as of December 2026.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="What you get" title="Search the way you think about a case." />
+      <Cards items={feats} />
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container narrow center">
+      <SectionHead center eyebrow="Scope" title="Indian courts only." lead="The library holds judgments of Indian courts, beginning with the Supreme Court and the Calcutta High Court. When you search for a tribunal matter, that tribunal's own orders come first." />
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow center">
+      <SectionHead center eyebrow="Availability" title="Included with eOffice Chambers and above." lead="Judgment search and the Landmark tab are part of the Chambers, Firm and Enterprise plans. A standalone version is coming soon." />
+      <a class="btn btn-secondary" href="/pricing/">See pricing</a>
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Questions about the library" />
+      <Faq items={faq} name="faq-search" />
+    </div>
+  </section>
+  <CtaBand />
+</BaseLayout>
