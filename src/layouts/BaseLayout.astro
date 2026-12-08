@@ -1,0 +1,65 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import { site } from "../data/site";
+const { title, description, crumbs = null, extraLd = [], pageType = "WebPage", noindex = false, dateModified } = Astro.props;
+const path = Astro.url.pathname;
+const url = site.url + path;
+const org: any = { "@type": "Organization", "@id": `${site.url}/#org`, name: "Vakpati Labs", url: `${site.url}/`, logo: `${site.url}/logo-512.png`, email: site.email,
+  description: "Indian legal-technology and AI software company. Vakpati Labs is a software company and does not practise law.",
+  address: { "@type": "PostalAddress", addressLocality: "New Town, Kolkata", addressRegion: "West Bengal", addressCountry: "IN", ...(site.street ? { streetAddress: site.street } : {}), ...(site.postalCode ? { postalCode: site.postalCode } : {}) },
+  contactPoint: { "@type": "ContactPoint", contactType: "customer support", email: site.email, areaServed: "IN", availableLanguage: ["en"] },
+  ...(site.legalName ? { legalName: site.legalName } : {}), ...(site.phone ? { telephone: site.phone } : {}) };
+const website = { "@type": "WebSite", "@id": `${site.url}/#website`, url: `${site.url}/`, name: "Vakpati Labs", inLanguage: "en-IN", publisher: { "@id": `${site.url}/#org` } };
+const page: any = { "@type": pageType, "@id": `${url}#page`, url, name: title, description, inLanguage: "en-IN", isPartOf: { "@id": `${site.url}/#website` } };
+if (dateModified) page.dateModified = dateModified;
+const graph: any[] = [org, website, page];
+if (crumbs) {
+  const ldCrumbs = crumbs.filter((c: any) => c.href !== undefined || c === crumbs[crumbs.length - 1]);
+  page.breadcrumb = { "@id": `${url}#crumbs` };
+  graph.push({ "@type": "BreadcrumbList", "@id": `${url}#crumbs`, itemListElement: ldCrumbs.map((c: any, i: number) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: site.url + (c.href ?? path) })) });
+}
+graph.push(...extraLd);
+const ld = JSON.stringify({ "@context": "https://schema.org", "@graph": graph });
+---
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={url} />
+  <link rel="preload" href="/fonts/newsreader-display-v1.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/inter-var-v1.woff2" as="font" type="font/woff2" crossorigin />
+  <meta name="theme-color" content="#FBF8F1" />
+  <meta name="color-scheme" content="light" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  {noindex && <meta name="robots" content="noindex" />}
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vakpati Labs" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={url} />
+  <meta property="og:image" content={`${site.url}/og/default.png`} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Vakpati Labs: legal software for the way Indian courts work." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" set:html={ld} />
+</head>
+<body>
+  <Header />
+  <main id="main" tabindex="-1">
+    {crumbs && <Breadcrumbs items={crumbs} />}
+    <slot />
+  </main>
+  <Footer />
+</body>
+</html>
