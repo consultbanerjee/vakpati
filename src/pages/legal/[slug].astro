@@ -9,10 +9,10 @@ const { slug } = Astro.params;
 const page = (legal as any)[slug];
 const meta: Record<string, [string, string]> = {
   privacy: ["Privacy Policy — Vakpati Labs", "How Vakpati Labs collects, uses, stores and protects personal data, your rights under the DPDP Act 2023 and how to reach our Grievance Officer."],
-  terms: ["Terms of Service — Vakpati Labs", "The terms that govern your use of eOffice, Vakpati, Judgment Search, Sampark and the Vakpati Labs website."],
+  terms: ["Terms of Service — Vakpati Labs", "The terms that govern your use of Vakpati and the Vakpati Labs website."],
   refunds: ["Refund and Cancellation Policy — Vakpati Labs", "How to cancel a Vakpati Labs plan, when refunds apply to monthly and yearly plans, and how long refunds take."],
   delivery: ["Shipping and Delivery Policy — Vakpati Labs", "Vakpati Labs delivers software online. No physical goods are shipped. Access details arrive by email within 24 hours."],
-  "account-deletion": ["Delete your account and data — Vakpati Labs", "How to delete your eOffice or Sampark account and data with Vakpati Labs: steps, what is deleted, what is kept and how long it takes."],
+  "account-deletion": ["Delete your account and data — Vakpati Labs", "How to delete your Vakpati or Sampark account and data with Vakpati Labs: steps, what is deleted, what is kept and how long it takes."],
   disclaimer: ["Disclaimer — Vakpati Labs", "Vakpati Labs is a software company. It does not practise law or give legal advice. AI output and court data must be verified."],
 };
 const legalClause = site.legalName ? ` (${site.legalName}${site.cin ? `, CIN ${site.cin}` : ""})` : "";
