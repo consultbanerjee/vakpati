@@ -9,7 +9,7 @@ import Mock from "../../components/Mock.astro";
 import Faq from "../../components/Faq.astro";
 import CtaBand from "../../components/CtaBand.astro";
 import { stats, statsNote } from "../../data/stats";
-import { plans, inr } from "../../data/pricing";
+import { plans } from "../../data/pricing";
 import { faqLd, eofficeLd } from "../../data/ld";
 const modules = [
   ["calendar", "Cause list and next dates", "Daily lists matched to your cases and grouped by bench. The next date updates when the court record changes."],
@@ -41,7 +41,7 @@ const faq = [
 ];
 const crumbs = [{ name: "Home", href: "/" }, { name: "Products", href: "/products/" }, { name: "eOffice" }];
 ---
-<BaseLayout title="eOffice by Vakpati Labs — Law office software" description="Cause list sync, case diary, drafting, judgment library, GST billing and a client portal for Indian advocates. 7-day free trial. From ₹499 a month." crumbs={crumbs} extraLd={[eofficeLd, faqLd("/products/eoffice/", faq)]}>
+<BaseLayout title="eOffice by Vakpati Labs — Law office software" description="Cause list sync, case diary, drafting, judgment library, GST billing and a client portal for Indian advocates. 7-day free trial. Contact us for pricing." crumbs={crumbs} extraLd={[eofficeLd, faqLd("/products/eoffice/", faq)]}>
   <ProductHero eyebrow="eOffice by Vakpati Labs" status="live" line="7-day free trial · Hosted in India · Your firm's own branding">
     <h1 slot="h1">The whole law office, <mark class="hl">in one screen.</mark></h1>
     <p slot="lead" class="lead">Cause list and hearing dates that keep themselves current. A case diary your juniors will actually use. Drafting help, a judgment library, GST billing and a portal your clients can log into. Built with practising advocates who file in these courts every week.</p>
@@ -109,19 +109,19 @@ const crumbs = [{ name: "Home", href: "/" }, { name: "Products", href: "/product
 
   <section class="section bg-surface">
     <div class="container">
-      <SectionHead eyebrow="Pricing" title="Simple plans, in rupees." />
+      <SectionHead eyebrow="Plans" title="A plan for every office." />
       <div class="plans">
         {plans.map((p) => (
           <div class="card plan">
             <h3 class="pname">{p.name}</h3>
             <p class="for">{p.for}</p>
-            <p class="price">{p.monthly ? <><span class="amt"><span class="inr">₹</span>{inr(p.monthly)}</span><span class="per">/ month + GST</span></> : <span class="amt">Let's talk</span>}</p>
+            <p class="price"><span class="amt">Contact for price</span></p>
             <p class="small mt-4">{p.users} · {p.storage}</p>
           </div>
         ))}
       </div>
-      <p class="mt-6">Yearly billing gives two months free. No per-case charges.</p>
-      <div class="actions"><a class="btn btn-secondary" href="/pricing/">Compare plans</a></div>
+      <p class="mt-6">No per-case charges. Write to us for a quotation.</p>
+      <div class="actions"><a class="btn btn-secondary" href="/pricing/">Compare plans</a> <a class="btn btn-primary" href="/contact/#demo">Contact for price</a></div>
     </div>
   </section>
 
