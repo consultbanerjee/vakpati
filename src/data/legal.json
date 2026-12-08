@@ -1,0 +1,512 @@
+{
+ "privacy": {
+  "title": "Privacy Policy",
+  "intro": "This policy explains what personal data Vakpati Labs collects, why, how long we keep it, who we share it with and what rights you have. It covers the website vakpatilabs.com and our Services, including the eOffice web application and Android app, Vakpati, Judgment Search and Sampark. It is published under the Information Technology Act, 2000 and the rules made under it, and the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;).",
+  "sections": [
+   {
+    "n": "1",
+    "title": "Who we are",
+    "html": "<p>Vakpati Labs is a software company based in New Town, Kolkata, West Bengal, India. For personal data that we decide how to use (for example, your account and billing details) we are the Data Fiduciary. You can reach us at <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>.</p>\n",
+    "id": "who-we-are"
+   },
+   {
+    "n": "2",
+    "title": "Our two roles",
+    "html": "<ul>\n<li><em>Your account data.</em> When you sign up, pay us or write to us, we decide how that data is used. We are responsible for it.</li>\n<li><em>Your firm&#39;s matter data.</em> When a firm uses eOffice, it stores information about its own clients, matters and staff. The firm decides what is stored and why. For that data the firm is the Data Fiduciary and we act only as its Data Processor, on its instructions. If you are a client of a firm that uses eOffice, please contact that firm first about your data.</li>\n</ul>\n",
+    "id": "our-two-roles"
+   },
+   {
+    "n": "3",
+    "title": "What we collect",
+    "html": "<ul>\n<li><em>Account details:</em> name, email address, phone number, firm or chamber name, role, city and login credentials.</li>\n<li><em>Billing details:</em> billing name and address, GSTIN if you give it, plan, invoices and payment status. Payments are handled by our payment gateway; we do not receive or store your full card number, CVV, UPI PIN or net-banking password.</li>\n<li><em>Content you put into the Services:</em> matters, parties, dates, diary entries, documents, drafts, invoices, messages and the questions you ask Vakpati.</li>\n<li><em>Usage and device data:</em> IP address, device and browser type, pages or screens used, dates and times, and error and security logs.</li>\n<li><em>Communications:</em> emails and messages you send us, and our replies.</li>\n<li><em>Court data:</em> case numbers you link, and public court records fetched for them.\nWe do not ask for, and do not store, your court e-filing passwords.</li>\n</ul>\n",
+    "id": "what-we-collect"
+   },
+   {
+    "n": "4",
+    "title": "This website",
+    "html": "<p>vakpatilabs.com sets no cookies and runs no analytics, advertising or tracking scripts. It contains no forms. Our hosting provider processes IP addresses and request logs to deliver the site and keep it secure. If you email us, we receive what you send.</p>\n",
+    "id": "this-website"
+   },
+   {
+    "n": "5",
+    "title": "Cookies in the applications",
+    "html": "<p>The eOffice application uses only the cookies or local storage needed to keep you signed in and to keep the service secure. We do not use advertising cookies.</p>\n",
+    "id": "cookies-in-the-applications"
+   },
+   {
+    "n": "6",
+    "title": "Why we use personal data",
+    "html": "<p>We use personal data to: (a) create and run your account and provide the Services you ask for; (b) fetch court dates and records for matters you link; (c) send service messages such as hearing alerts, reminders, invoices and security notices by email, in-app notice or WhatsApp, as you choose; (d) bill you and keep accounts and tax records; (e) give support and answer you; (f) keep the Services secure, prevent misuse and fix faults; and (g) meet legal obligations. We do not sell personal data and we do not use it for third-party advertising.</p>\n",
+    "id": "why-we-use-personal-data"
+   },
+   {
+    "n": "7",
+    "title": "Legal basis",
+    "html": "<p>We process personal data with your consent, given when you create an account, start a trial or write to us, and for the legitimate uses allowed by the DPDP Act, such as performing what you have voluntarily asked us to do and complying with the law. You may withdraw consent at any time (clause 12); we will then stop the processing that depended on it, which may mean closing your account.</p>\n",
+    "id": "legal-basis"
+   },
+   {
+    "n": "8",
+    "title": "AI features",
+    "html": "<p>When you use Vakpati or the AI drafting desk, the text needed for that request (your question and the relevant passages or documents) is sent to our AI model provider to generate the response. Do not put more personal data into a prompt than the task needs. AI output can be wrong and must be checked by a qualified advocate.</p>\n",
+    "id": "ai-features"
+   },
+   {
+    "n": "9",
+    "title": "Who we share data with",
+    "html": "<p>We share personal data only with:</p>\n<ul>\n<li><em>Service providers who work for us under contract:</em> cloud hosting and backup providers; email, SMS and WhatsApp Business messaging providers; our payment gateway (Razorpay); AI model providers; and support tools.</li>\n<li><em>Google Drive:</em> when your firm connects its own Google account, documents are stored in that firm&#39;s Google Drive under Google&#39;s terms with the firm.</li>\n<li><em>Your firm and people it authorises:</em> for example, a client who is given portal access sees what the firm chooses to show.</li>\n<li><em>Authorities:</em> when the law requires it, or to protect rights, safety and the security of the Services.</li>\n<li><em>A successor:</em> if our business is reorganised or transferred, under the same protections.\nWe do not allow these providers to use your data for their own marketing.</li>\n</ul>\n",
+    "id": "who-we-share-data-with"
+   },
+   {
+    "n": "10",
+    "title": "Where data is stored",
+    "html": "<p>The eOffice application servers, databases and their nightly backups are located in India. Some of the providers in clause 9 (for example, AI model, messaging, email and file-storage providers) may process data on servers outside India. We transfer personal data outside India only as permitted by the DPDP Act and other Indian law, and only to the extent needed to provide the Services.</p>\n",
+    "id": "where-data-is-stored"
+   },
+   {
+    "n": "11",
+    "title": "How long we keep data",
+    "html": "<ul>\n<li>Account and content data: for as long as your account is active.</li>\n<li>After you close your account or ask for deletion: deleted from live systems within 30 days and from backups within 90 days.</li>\n<li>Trial accounts that do not move to a paid plan: kept for 30 days after the trial ends, then deleted.</li>\n<li>Invoices, payment and tax records: kept for 8 years, as required by tax and company law.</li>\n<li>Security and access logs: kept for 1 year.</li>\n<li>Emails with us: up to 3 years after the last message.\nWhere the law requires a longer period, or a dispute is pending, we keep what is needed until it ends.</li>\n</ul>\n",
+    "id": "how-long-we-keep-data"
+   },
+   {
+    "n": "12",
+    "title": "Your rights",
+    "html": "<p>Under the DPDP Act you may: (a) ask for a summary of your personal data that we process and how we process it; (b) ask us to correct, complete or update it; (c) ask us to erase it; (d) withdraw your consent; (e) nominate another person to exercise your rights if you die or become incapable; and (f) have your grievance redressed. To use any right, write to <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a> from your registered email address. We may need to verify your identity. We respond within 15 days. To delete your account, see the <a href=\"/legal/account-deletion/\">account deletion page</a>. You also have duties under the Act, including not to impersonate another person or file false complaints.</p>\n",
+    "id": "your-rights"
+   },
+   {
+    "n": "13",
+    "title": "Security",
+    "html": "<p>We use reasonable security practices and procedures, including encryption in transit, access controls by role, separation of each firm&#39;s data, an audit trail of changes and nightly backups. No system is perfectly secure. If a personal data breach affects you, we will inform you and the Data Protection Board of India as the law requires.</p>\n",
+    "id": "security"
+   },
+   {
+    "n": "14",
+    "title": "Children",
+    "html": "<p>The Services are for legal professionals and their clients and are not meant for anyone under 18. We do not knowingly collect personal data from children. If you believe a child has given us personal data, write to us and we will delete it.</p>\n",
+    "id": "children"
+   },
+   {
+    "n": "15",
+    "title": "Grievances",
+    "html": "<p>Write to: Grievance Officer, Vakpati Labs, New Town, Kolkata, West Bengal, India; email <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>, subject &quot;Grievance&quot;. We acknowledge complaints within 24 hours and resolve them within 15 days. If you are not satisfied with our response, you may complain to the Data Protection Board of India.</p>\n",
+    "id": "grievances"
+   },
+   {
+    "n": "16",
+    "title": "Changes to this policy",
+    "html": "<p>We may update this policy. The date at the top shows the latest version. If a change is significant we will tell account holders by email or in the application before it takes effect.</p>\n",
+    "id": "changes-to-this-policy"
+   },
+   {
+    "n": "17",
+    "title": "Governing law",
+    "html": "<p>This policy is governed by the laws of India. Courts at Kolkata have exclusive jurisdiction.</p>\n",
+    "id": "governing-law"
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms of Service",
+  "intro": "These terms are an agreement between you and Vakpati Labs. They apply when you visit vakpatilabs.com or use eOffice, Vakpati, Judgment Search or Sampark (the &quot;Services&quot;). By creating an account, starting a trial, paying for a plan or using the Services, you accept these terms. If you accept them for a firm, you confirm that you have authority to do so, and &quot;you&quot; includes that firm. These terms are an electronic record under the Information Technology Act, 2000 and need no physical signature.",
+  "sections": [
+   {
+    "n": "1",
+    "title": "Who we are",
+    "html": "<p>Vakpati Labs is a software company with its office at New Town, Kolkata, West Bengal, India. Email: <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>.</p>\n",
+    "id": "who-we-are"
+   },
+   {
+    "n": "2",
+    "title": "We are a software company, not a law firm",
+    "html": "<p>Vakpati Labs does not practise law, give legal advice, appear before any court or tribunal, or file anything on your behalf. Using the Services does not create an advocate-client relationship with us. The Services are tools for legal professionals. You remain solely responsible for your professional work, including every draft, filing, date and citation, and for complying with the Advocates Act, 1961 and the Bar Council of India Rules.</p>\n",
+    "id": "we-are-a-software-company-not-a-law-firm"
+   },
+   {
+    "n": "3",
+    "title": "Who may use the Services",
+    "html": "<p>You must be at least 18 years old and able to enter into a contract. Keep your login details confidential. You are responsible for what is done through your account and through the accounts of users you add (staff, juniors and clients). Tell us at once if you suspect unauthorised use.</p>\n",
+    "id": "who-may-use-the-services"
+   },
+   {
+    "n": "4",
+    "title": "Free trial",
+    "html": "<p>New firms get a 7-day free trial of eOffice. Nothing is charged during the trial. If you do not choose a paid plan, access ends when the trial ends and trial data is deleted 30 days later.</p>\n",
+    "id": "free-trial"
+   },
+   {
+    "n": "5",
+    "title": "Plans, prices and taxes",
+    "html": "<p>Plans and prices are published on our <a href=\"/pricing/\">Pricing page</a> in Indian rupees. Prices exclude GST, which is added at the prevailing rate (18% at present); the Pricing page also shows the total payable. Fees are payable in advance for each month or year. We may change prices for future billing periods with at least 30 days&#39; notice; a change never affects a period you have already paid for.</p>\n",
+    "id": "plans-prices-and-taxes"
+   },
+   {
+    "n": "6",
+    "title": "Metered features",
+    "html": "<p>Court-data lookups and AI drafting are included up to the allowance of your plan. Use beyond the allowance is charged at cost. The cost is shown to you before you confirm the use.</p>\n",
+    "id": "metered-features"
+   },
+   {
+    "n": "7",
+    "title": "Payment and renewal",
+    "html": "<p>Payments are processed by Razorpay. If you have authorised recurring payments, your plan renews automatically at the end of each period, after any pre-debit notice required by Reserve Bank of India rules; you can cancel the authorisation at any time. Otherwise we send a renewal invoice or payment link before the period ends. If a payment fails or remains unpaid for 7 days after the due date, we may suspend the account after notice. We issue a GST invoice for every payment.</p>\n",
+    "id": "payment-and-renewal"
+   },
+   {
+    "n": "8",
+    "title": "Cancellation and refunds",
+    "html": "<p>You may cancel at any time. Refunds are governed by our <a href=\"/legal/refunds/\">Refund and Cancellation Policy</a>, which is part of these terms.</p>\n",
+    "id": "cancellation-and-refunds"
+   },
+   {
+    "n": "9",
+    "title": "Delivery",
+    "html": "<p>The Services are delivered online. See the <a href=\"/legal/delivery/\">Shipping and Delivery Policy</a>.</p>\n",
+    "id": "delivery"
+   },
+   {
+    "n": "10",
+    "title": "Your content",
+    "html": "<p>You, or your firm and its clients, own everything you put into the Services. You give us permission to host, copy, process and display that content only to provide and secure the Services for you. You confirm that you have the right to upload it, including any client consent that the law or professional rules require. You can ask us for an export of your content while your account is active. Our handling of personal data is described in the <a href=\"/legal/privacy/\">Privacy Policy</a>.</p>\n",
+    "id": "your-content"
+   },
+   {
+    "n": "11",
+    "title": "Acceptable use",
+    "html": "<p>You agree not to:</p>\n<ul>\n<li>use the Services for anything unlawful, or to store or send content that is defamatory, obscene, harassing, hateful, harmful to children, infringing, deceptive or that threatens the security or sovereignty of India, or is otherwise prohibited under the Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021;</li>\n<li>impersonate anyone, or misstate your professional status;</li>\n<li>probe, scan or break the security of the Services, access another firm&#39;s data, or interfere with the Services;</li>\n<li>scrape, bulk-download or resell the judgment library or court data, or use the Services to build a competing product;</li>\n<li>send unsolicited bulk messages through the messaging features;</li>\n<li>share one user login among several people.\nWe may remove content or suspend accounts that break these rules, and we will act on valid complaints and lawful orders within the time the law requires.</li>\n</ul>\n",
+    "id": "acceptable-use"
+   },
+   {
+    "n": "12",
+    "title": "AI features",
+    "html": "<p>Vakpati and the AI drafting desk produce output automatically. Output may be inaccurate, incomplete or out of date; a citation may be wrong; an overruling check may miss a later judgment. AI output is not legal advice. You must review and verify all output, and read the judgments relied on, before using it. You are responsible for how you use it.</p>\n",
+    "id": "ai-features"
+   },
+   {
+    "n": "13",
+    "title": "Court data and judgments",
+    "html": "<p>Cause lists, case status, next dates and orders are fetched from public court sources that we do not control. They may be delayed, incomplete or wrong, and court websites may be unavailable. Always confirm dates and orders against the official record of the court. Judgments are reproduced from public sources; check the certified or reported copy before citing. We are not affiliated with any court, tribunal, eCourts, the National Informatics Centre, any Bar Council or any government body.</p>\n",
+    "id": "court-data-and-judgments"
+   },
+   {
+    "n": "14",
+    "title": "Third-party services",
+    "html": "<p>Some features rely on services run by others, such as Google Drive, WhatsApp, email providers and Razorpay. Your use of them is also subject to their terms. We are not responsible for their acts, failures or changes.</p>\n",
+    "id": "third-party-services"
+   },
+   {
+    "n": "15",
+    "title": "Your branding",
+    "html": "<p>Where your plan lets the portal carry your firm&#39;s name, logo and colours, you confirm you have the right to use them and you allow us to display them for that purpose. You are responsible for what your firm&#39;s portal says to your clients.</p>\n",
+    "id": "your-branding"
+   },
+   {
+    "n": "16",
+    "title": "Our intellectual property",
+    "html": "<p>The Services, including software, design, text and the names and logos &quot;Vakpati&quot;, &quot;Vakpati Labs&quot; and &quot;Sampark&quot;, belong to Vakpati Labs or its licensors. We give you a limited, non-exclusive, non-transferable right to use the Services during your plan. You may not copy, modify, reverse-engineer or sub-license them except as the law allows. If you send us suggestions, we may use them without obligation.</p>\n",
+    "id": "our-intellectual-property"
+   },
+   {
+    "n": "17",
+    "title": "Availability and changes",
+    "html": "<p>We work to keep the Services available and backed up, but we do not promise uninterrupted or error-free service. We may carry out maintenance, and we may add, change or withdraw features. If we withdraw a paid feature that matters to you, you may cancel and receive a pro-rata refund for the unused period. Features described as &quot;coming soon&quot; or &quot;roadmap&quot; are plans, not commitments.</p>\n",
+    "id": "availability-and-changes"
+   },
+   {
+    "n": "18",
+    "title": "Suspension and termination",
+    "html": "<p>You may stop using the Services at any time. We may suspend or end your access if you seriously or repeatedly break these terms, if payment is overdue after notice, or if the law requires. Where it is reasonable we will give notice and a chance to put things right. After termination you may ask for an export of your content within 30 days; after that it is deleted as described in the Privacy Policy.</p>\n",
+    "id": "suspension-and-termination"
+   },
+   {
+    "n": "19",
+    "title": "Disclaimers",
+    "html": "<p>The Services are provided &quot;as is&quot; and &quot;as available&quot;. To the extent the law allows, we exclude all warranties not expressly stated in these terms, including implied warranties of merchantability, fitness for a particular purpose and non-infringement. We do not warrant any legal outcome, and we do not warrant that a hearing date, alert, draft, search result or citation is correct or complete.</p>\n",
+    "id": "disclaimers"
+   },
+   {
+    "n": "20",
+    "title": "Limit of liability",
+    "html": "<p>To the extent the law allows: (a) we are not liable for indirect or consequential loss, loss of profit, business, goodwill or data, or for any loss arising from a missed date, a rejected filing, an adverse order or reliance on AI output or court data; and (b) our total liability arising out of the Services in any 12-month period is limited to the fees you paid us for the Services in that period. Nothing in these terms excludes liability that cannot be excluded under Indian law, or takes away rights you have as a consumer under the Consumer Protection Act, 2019.</p>\n",
+    "id": "limit-of-liability"
+   },
+   {
+    "n": "21",
+    "title": "Indemnity",
+    "html": "<p>You will indemnify us against claims, losses and costs arising from your content, your use of the Services in breach of these terms or of the law, or a dispute between you and your clients or users.</p>\n",
+    "id": "indemnity"
+   },
+   {
+    "n": "22",
+    "title": "Confidentiality",
+    "html": "<p>We treat your content as confidential. We access it only to provide, secure and support the Services, when you ask us to, or when the law requires.</p>\n",
+    "id": "confidentiality"
+   },
+   {
+    "n": "23",
+    "title": "Grievances",
+    "html": "<p>Complaints may be sent to: Grievance Officer, Vakpati Labs, New Town, Kolkata, West Bengal, India; email <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>. We acknowledge complaints within 24 hours and resolve them within 15 days.</p>\n",
+    "id": "grievances"
+   },
+   {
+    "n": "24",
+    "title": "Changes to these terms",
+    "html": "<p>We may update these terms. The date at the top shows the latest version. We will tell account holders about significant changes by email or in the application at least 15 days before they take effect. If you continue to use the Services after that, you accept the new terms.</p>\n",
+    "id": "changes-to-these-terms"
+   },
+   {
+    "n": "25",
+    "title": "General",
+    "html": "<p>If part of these terms is found unenforceable, the rest remains in force. Our not enforcing a right is not a waiver. You may not transfer your rights under these terms without our consent; we may transfer ours as part of a reorganisation or sale of the business. Neither party is liable for failure caused by events beyond its reasonable control. Notices to you go to your registered email address; notices to us go to <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>.</p>\n",
+    "id": "general"
+   },
+   {
+    "n": "26",
+    "title": "Governing law and jurisdiction",
+    "html": "<p>These terms are governed by the laws of India. Subject to any right you have to approach a consumer commission, the courts at Kolkata, West Bengal have exclusive jurisdiction over any dispute arising from these terms or the Services.</p>\n",
+    "id": "governing-law-and-jurisdiction"
+   }
+  ]
+ },
+ "refunds": {
+  "title": "Refund and Cancellation Policy",
+  "intro": "This policy explains how to cancel a Vakpati Labs subscription and when you can get money back. It is part of our Terms of Service.",
+  "sections": [
+   {
+    "n": "1",
+    "title": "Free trial",
+    "html": "<p>Every eOffice plan starts with a 7-day free trial. Nothing is charged during the trial, so there is nothing to refund. If you do not choose a paid plan, access ends when the trial ends.</p>\n",
+    "id": "free-trial"
+   },
+   {
+    "n": "2",
+    "title": "How to cancel",
+    "html": "<p>You can cancel at any time. Write to <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a> from your registered email address with the subject &quot;Cancel subscription&quot; and your firm&#39;s name, or use the cancel option in your account settings where it is available. We confirm every cancellation by email. If you pay by recurring mandate, cancelling also stops future debits.</p>\n",
+    "id": "how-to-cancel"
+   },
+   {
+    "n": "3",
+    "title": "Monthly plans",
+    "html": "<p>You may cancel a monthly plan at any time. Your access continues until the end of the month you have already paid for, and no further amount is charged. We do not refund the running month, in whole or in part.</p>\n",
+    "id": "monthly-plans"
+   },
+   {
+    "n": "4",
+    "title": "Yearly plans",
+    "html": "<p>If you cancel a yearly plan <strong>within 30 days of purchase</strong>, we refund the amount you paid less the months you have used. A month that has started counts as a used month, and used months are charged at the monthly price of your plan.</p>\n<p>Example: Chambers yearly costs ₹14,990 plus GST. You cancel on day 20. One month is used, charged at ₹1,499. Your refund is ₹14,990 less ₹1,499, which is ₹13,491, plus the GST paid on that amount.</p>\n<p>If you cancel a yearly plan <strong>after 30 days</strong>, no refund is due. Your access continues until the end of the year you have paid for, and the plan does not renew.</p>\n",
+    "id": "yearly-plans"
+   },
+   {
+    "n": "5",
+    "title": "Metered use",
+    "html": "<p>Charges for court-data lookups and AI drafting beyond your plan&#39;s allowance are for services already delivered and are not refundable.</p>\n",
+    "id": "metered-use"
+   },
+   {
+    "n": "6",
+    "title": "Wrong or duplicate charges",
+    "html": "<p>If you were charged twice, charged after cancelling, or charged a wrong amount, write to us within 30 days of the charge. We will check and refund the excess in full.</p>\n",
+    "id": "wrong-or-duplicate-charges"
+   },
+   {
+    "n": "7",
+    "title": "If we end the service",
+    "html": "<p>If we withdraw a paid Service, or close your account for a reason that is not a breach of the Terms, we refund the unused part of what you have paid, pro rata.</p>\n",
+    "id": "if-we-end-the-service"
+   },
+   {
+    "n": "8",
+    "title": "How and when refunds are paid",
+    "html": "<p>Approved refunds are processed within 7-10 working days to the original payment method. We cannot refund in cash or to a different account. Your bank or card issuer may take a few more days to show the credit. We issue a GST credit note where the law requires one.</p>\n",
+    "id": "how-and-when-refunds-are-paid"
+   },
+   {
+    "n": "9",
+    "title": "Charges for cancelling",
+    "html": "<p>We do not charge a cancellation fee.</p>\n",
+    "id": "charges-for-cancelling"
+   },
+   {
+    "n": "10",
+    "title": "Your data after cancellation",
+    "html": "<p>You can ask for an export of your data while your access continues. After access ends, data is handled as described in the Privacy Policy and the account deletion page.</p>\n",
+    "id": "your-data-after-cancellation"
+   },
+   {
+    "n": "11",
+    "title": "Questions and complaints",
+    "html": "<p>Write to <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a>. If you are not satisfied, write to the Grievance Officer at the same address with the subject &quot;Grievance&quot;; we acknowledge within 24 hours and resolve within 15 days.</p>\n",
+    "id": "questions-and-complaints"
+   }
+  ]
+ },
+ "delivery": {
+  "title": "Shipping and Delivery Policy",
+  "intro": "Vakpati Labs sells software services that are delivered online. This policy explains how and when you get access.",
+  "sections": [
+   {
+    "n": "1",
+    "title": "Nothing is shipped",
+    "html": "<p>Our Services are digital. We do not ship physical goods, and there are no shipping or delivery charges.</p>\n",
+    "id": "nothing-is-shipped"
+   },
+   {
+    "n": "2",
+    "title": "How the service is delivered",
+    "html": "<p>After your payment is confirmed, your access credentials (your login address and sign-in details) are sent <strong>by email within 24 hours, and usually instantly</strong>, to the email address you gave when you signed up. If you are already on a trial, your paid plan is switched on in the same account and you keep your data.</p>\n",
+    "id": "how-the-service-is-delivered"
+   },
+   {
+    "n": "3",
+    "title": "Where you can use it",
+    "html": "<p>eOffice runs in a web browser on a computer, tablet or phone with an internet connection. An Android app will be available through Google Play when it is listed. Services are offered to customers in India.</p>\n",
+    "id": "where-you-can-use-it"
+   },
+   {
+    "n": "4",
+    "title": "Renewals and upgrades",
+    "html": "<p>Renewals, upgrades and added users take effect as soon as payment is confirmed. No new credentials are needed.</p>\n",
+    "id": "renewals-and-upgrades"
+   },
+   {
+    "n": "5",
+    "title": "If you do not receive access",
+    "html": "<p>Check your spam or promotions folder. If nothing has arrived within 24 hours of payment, write to <a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a> from the email address you used to pay, with your firm&#39;s name and the payment reference. We will switch on your access or, if we cannot, refund the payment in full.</p>\n",
+    "id": "if-you-do-not-receive-access"
+   },
+   {
+    "n": "6",
+    "title": "Invoices",
+    "html": "<p>A GST invoice is emailed for every payment.</p>\n",
+    "id": "invoices"
+   },
+   {
+    "n": "7",
+    "title": "Cancellation and refunds",
+    "html": "<p>See the <a href=\"/legal/refunds/\">Refund and Cancellation Policy</a>.</p>\n",
+    "id": "cancellation-and-refunds"
+   }
+  ]
+ },
+ "account-deletion": {
+  "title": "Delete your account and data",
+  "intro": "This page explains how to delete your account and data in the apps and services of <strong>Vakpati Labs</strong>: <strong>eOffice</strong> (web and Android) and <strong>Sampark</strong>. You do not need to install or open the app to make a request.",
+  "sections": [
+   {
+    "n": "1",
+    "title": "How to request deletion",
+    "html": "<ol>\n<li>Send an email to <strong><a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a></strong> from the email address registered on your account. <a class=\"btn btn-primary btn-inline\" href=\"mailto:info@vakpatilabs.com?subject=Account%20deletion%20request&body=Registered%20email%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0AProduct%20(eOffice%20or%20Sampark)%3A%20%0D%0ADelete%20(whole%20account%20or%20specific%20data)%3A%20%0D%0A\">Email a deletion request</a></li>\n<li>Use the subject <strong>&quot;Account deletion request&quot;</strong> and tell us your firm or chamber name and which product you use.</li>\n<li>We confirm that the request is yours, by replying to your registered email address.</li>\n<li>We delete the account and confirm by email when it is done.</li>\n</ol>\n<p>If the app shows a &quot;Delete account&quot; option in Settings, you can use that instead; the result is the same.</p>\n",
+    "id": "how-to-request-deletion"
+   },
+   {
+    "n": "2",
+    "title": "What is deleted",
+    "html": "<p>Your user profile and login; your firm&#39;s workspace, including matters, parties, diary entries, tasks, drafts and invoices you created; messages; Vakpati questions and answers; stored tokens that connect third-party services; and your notification settings.</p>\n",
+    "id": "what-is-deleted"
+   },
+   {
+    "n": "3",
+    "title": "What we keep, and for how long",
+    "html": "<ul>\n<li>Invoices, payment and tax records: 8 years, as required by tax and company law.</li>\n<li>Security and access logs: 1 year.</li>\n<li>Backups: deleted data may remain in encrypted backups for up to 90 days before it is overwritten.</li>\n<li>Records needed for a pending legal claim or a lawful order: until it ends.\nNothing else is kept.</li>\n</ul>\n",
+    "id": "what-we-keep-and-for-how-long"
+   },
+   {
+    "n": "4",
+    "title": "How long it takes",
+    "html": "<p>We acknowledge your request within 2 working days and delete your data from live systems within 30 days of confirming it.</p>\n",
+    "id": "how-long-it-takes"
+   },
+   {
+    "n": "5",
+    "title": "Deleting some data without closing the account",
+    "html": "<p>You can ask us to delete specific data (for example one matter, one document or your chat history) and keep your account. Write to the same address and say what should be deleted.</p>\n",
+    "id": "deleting-some-data-without-closing-the-account"
+   },
+   {
+    "n": "6",
+    "title": "If your account belongs to a firm",
+    "html": "<p>If you are a staff member or a client using a firm&#39;s portal, the firm controls that workspace. Ask the firm&#39;s administrator to remove you, or write to us and we will pass your request to the firm.</p>\n",
+    "id": "if-your-account-belongs-to-a-firm"
+   },
+   {
+    "n": "7",
+    "title": "Files in Google Drive",
+    "html": "<p>Documents stored in your firm&#39;s own Google Drive stay in that Drive. Deleting your account with us does not delete them; you can remove them in Google Drive yourself.</p>\n",
+    "id": "files-in-google-drive"
+   },
+   {
+    "n": "8",
+    "title": "Paid plans",
+    "html": "<p>Deleting an account also cancels the plan. Refunds follow the <a href=\"/legal/refunds/\">Refund and Cancellation Policy</a>.</p>\n",
+    "id": "paid-plans"
+   }
+  ]
+ },
+ "disclaimer": {
+  "title": "Disclaimer",
+  "intro": "Please read this together with our Terms of Service.",
+  "sections": [
+   {
+    "n": "1",
+    "title": "Vakpati Labs is not a law firm",
+    "html": "<p>Vakpati Labs is a software company. It does not practise law, give legal advice or legal opinions, appear before any court or tribunal, or file documents for anyone. Nothing on this website or in our products is legal advice, and using them does not create an advocate-client relationship with Vakpati Labs.</p>\n",
+    "id": "vakpati-labs-is-not-a-law-firm"
+   },
+   {
+    "n": "2",
+    "title": "Not an advertisement for legal services",
+    "html": "<p>This website describes software. It is not an advertisement, solicitation or invitation for legal work on behalf of any advocate or law firm. Advocates who helped build our products are not named or promoted here.</p>\n",
+    "id": "not-an-advertisement-for-legal-services"
+   },
+   {
+    "n": "3",
+    "title": "AI output must be verified",
+    "html": "<p>Vakpati and the AI drafting desk generate text automatically. The output may be inaccurate, incomplete or out of date, may cite a judgment wrongly, and may fail to notice that a judgment has been overruled, modified or distinguished. It is a starting point for a qualified advocate, who must read the sources and verify every proposition, citation and draft before relying on it or filing it.</p>\n",
+    "id": "ai-output-must-be-verified"
+   },
+   {
+    "n": "4",
+    "title": "Court data must be confirmed",
+    "html": "<p>Cause lists, next dates, case status and orders are collected from public court sources. They can be delayed, incomplete or wrong. Always confirm against the official cause list and the record of the court concerned. An alert from our software is a convenience, not a substitute for the court&#39;s own notice.</p>\n",
+    "id": "court-data-must-be-confirmed"
+   },
+   {
+    "n": "5",
+    "title": "Judgments",
+    "html": "<p>Judgments in our library are reproduced from public sources. Before citing, check the text against a certified copy or an authorised report.</p>\n",
+    "id": "judgments"
+   },
+   {
+    "n": "6",
+    "title": "No affiliation",
+    "html": "<p>Vakpati Labs and its products are not affiliated with, endorsed by or connected to the Supreme Court of India, any High Court, district court or tribunal, the eCourts project, the National Informatics Centre or its e-Office product, the Bar Council of India, any State Bar Council or any government department.</p>\n",
+    "id": "no-affiliation"
+   },
+   {
+    "n": "7",
+    "title": "Illustrations and status",
+    "html": "<p>Screens shown on this website are illustrations with sample data; they do not show real cases or real people. Products and features marked &quot;Coming soon&quot; or &quot;Roadmap&quot; are not available today, may change and may not be released.</p>\n",
+    "id": "illustrations-and-status"
+   },
+   {
+    "n": "8",
+    "title": "Figures",
+    "html": "<p>Numbers on this site, such as the count of judgments or forums, are stated as of the date shown beside them and will change.</p>\n",
+    "id": "figures"
+   },
+   {
+    "n": "9",
+    "title": "Trademarks",
+    "html": "<p>WhatsApp, Google Drive, Google Play and Razorpay are trademarks of their respective owners. Their mention describes how our software works with them and does not imply endorsement.</p>\n",
+    "id": "trademarks"
+   },
+   {
+    "n": "10",
+    "title": "Governing law",
+    "html": "<p>This disclaimer is governed by the laws of India. Courts at Kolkata have exclusive jurisdiction.</p>\n",
+    "id": "governing-law"
+   }
+  ]
+ }
+}
