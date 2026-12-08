@@ -138,7 +138,7 @@
    {
     "n": "5",
     "title": "Plans, prices and taxes",
-    "html": "<p>Plans and prices are published on our <a href=\"/pricing/\">Pricing page</a> in Indian rupees. Prices exclude GST, which is added at the prevailing rate (18% at present); the Pricing page also shows the total payable. Fees are payable in advance for each month or year. We may change prices for future billing periods with at least 30 days&#39; notice; a change never affects a period you have already paid for.</p>\n",
+    "html": "<p>Prices are quoted on request, in Indian rupees, and confirmed to you in writing (by quotation, order form or invoice) before you pay. Prices exclude GST, which is added at the prevailing rate (18% at present); the quotation and invoice show the total payable. Fees are payable in advance for each month or year. We may change prices for future billing periods with at least 30 days&#39; notice; a change never affects a period you have already paid for.</p>\n",
     "id": "plans-prices-and-taxes"
    },
    {
@@ -294,7 +294,7 @@
    {
     "n": "4",
     "title": "Yearly plans",
-    "html": "<p>If you cancel a yearly plan <strong>within 30 days of purchase</strong>, we refund the amount you paid less the months you have used. A month that has started counts as a used month, and used months are charged at the monthly price of your plan.</p>\n<p>Example: Chambers yearly costs ₹14,990 plus GST. You cancel on day 20. One month is used, charged at ₹1,499. Your refund is ₹14,990 less ₹1,499, which is ₹13,491, plus the GST paid on that amount.</p>\n<p>If you cancel a yearly plan <strong>after 30 days</strong>, no refund is due. Your access continues until the end of the year you have paid for, and the plan does not renew.</p>\n",
+    "html": "<p>If you cancel a yearly plan <strong>within 30 days of purchase</strong>, we refund the amount you paid less the months you have used. A month that has started counts as a used month, and used months are charged at the monthly price of your plan.</p>\n<p>Example: you pay for a yearly plan and cancel on day 20. One month is used and is charged at the monthly price quoted for your plan. You are refunded the yearly amount less that one month, plus the GST paid on the refunded amount.</p>\n<p>If you cancel a yearly plan <strong>after 30 days</strong>, no refund is due. Your access continues until the end of the year you have paid for, and the plan does not renew.</p>\n",
     "id": "yearly-plans"
    },
    {
