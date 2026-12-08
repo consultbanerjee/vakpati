@@ -16,8 +16,8 @@ Output is in `dist/`. Deploy by uploading `dist/` to the Cloudflare Pages projec
 
 ## Layout
 
-- `src/pages` — routes (home, products, pricing, about, security, contact, legal)
+- `src/pages` — routes (home, vakpati product page, about, security, contact, legal)
 - `src/components`, `src/layouts`, `src/styles/global.css`
-- `src/data` — site facts, pricing, products, JSON-LD helpers
+- `src/data` — site facts, product sections, JSON-LD helpers
 - `public` — fonts, icons, `_headers`, `_redirects`, robots, sitemap inputs
 - `scripts` — icon rendering, legal-text generation, post-build step
