@@ -1,0 +1,10 @@
+import sharp from 'sharp'; import fs from 'fs';
+const P='/home/claude/vk/site/public/';
+const fav=fs.readFileSync(P+'favicon.svg'); const mask=fs.readFileSync(P+'icon-maskable.svg'); const mark=fs.readFileSync(P+'logo-mark.svg');
+await sharp(fav,{density:300}).resize(32,32).png().toFile(P+'favicon-32.png');
+const pad=async(svg,size,frac,out)=>{const inner=Math.round(size*(1-2*frac));const img=await sharp(svg,{density:600}).resize(inner,inner).png().toBuffer();await sharp({create:{width:size,height:size,channels:4,background:'#FBF8F1'}}).composite([{input:img,gravity:'center'}]).png().toFile(P+out);};
+await pad(fav,180,0.12,'apple-touch-icon.png');
+await pad(mark,512,0.12,'logo-512.png');
+await sharp(mask,{density:300}).resize(192,192).png().toFile(P+'icon-192.png');
+await sharp(mask,{density:300}).resize(512,512).png().toFile(P+'icon-512.png');
+await sharp(fs.readFileSync('/home/claude/vk/site/scripts/og-default.svg'),{density:96}).resize(1200,630).png({palette:true,colours:64}).toFile(P+'og/default.png');
