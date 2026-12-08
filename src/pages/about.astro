@@ -2,11 +2,8 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import SectionHead from "../components/SectionHead.astro";
 import Cards from "../components/Cards.astro";
-import Icon from "../components/Icon.astro";
-import Pill from "../components/Pill.astro";
 import Orbit from "../components/Orbit.astro";
 import CtaBand from "../components/CtaBand.astro";
-import { site } from "../data/site";
 const crumbs = [{ name: "Home", href: "/" }, { name: "About" }];
 ---
 <BaseLayout title="About Vakpati Labs — Legal technology from Kolkata" description="An Indian legal-technology company in New Town, Kolkata, building software with practising advocates of the Calcutta High Court and Supreme Court." crumbs={crumbs} pageType="AboutPage">
@@ -39,39 +36,5 @@ const crumbs = [{ name: "Home", href: "/" }, { name: "About" }];
       </div>
     </div>
   </section>
-  <section class="section bg-surface">
-    <div class="container narrow">
-      <div class="callout"><Icon name="alert" /><div><strong>We are a software company, not a law firm.</strong><p>Vakpati Labs does not practise law, give legal advice or appear in court. Our software supports advocates; the advocate remains responsible for every word that is filed.</p></div></div>
-    </div>
-  </section>
-  <section class="section">
-    <div class="container narrow">
-      <SectionHead eyebrow="Company facts" title="At a glance." />
-      <dl class="facts">
-        <div><dt>Name</dt><dd>{site.legalName || "Vakpati Labs"}</dd></div>
-        {site.cin && <div><dt>CIN</dt><dd>{site.cin}</dd></div>}
-        <div><dt>What we do</dt><dd>Legal-technology and AI software</dd></div>
-        <div><dt>Office</dt><dd>New Town, Kolkata, West Bengal, India</dd></div>
-        <div><dt>Email</dt><dd><a href={`mailto:${site.email}`}>{site.email}</a></dd></div>
-        {site.gstin && <div><dt>GSTIN</dt><dd>{site.gstin}</dd></div>}
-        {!site.legalName && <div><dt>Status</dt><dd>Vakpati Labs is being incorporated as a private limited company in India.</dd></div>}
-      </dl>
-    </div>
-  </section>
-  <section class="section bg-surface">
-    <div class="container">
-      <SectionHead eyebrow="Roadmap" title="What we are working on next." lead="These are plans, not products. They are not available today." />
-      <div class="grid grid-2">
-        <div class="card"><Pill status="roadmap" /><h3 class="mt-4">ITR e-filing platform</h3><p>An e-filing intermediary platform for income-tax returns.</p></div>
-        <div class="card"><Pill status="roadmap" /><h3 class="mt-4">More courts</h3><p>Cause-list and judgment coverage beyond West Bengal, the Supreme Court and the Calcutta High Court.</p></div>
-      </div>
-    </div>
-  </section>
   <CtaBand title="Talk to us." text="Questions, a demo, or a hard problem from your office: we read every message." />
 </BaseLayout>
-<style>
-  .facts { display: grid; border-top: 1px solid var(--border); }
-  .facts div { display: grid; gap: .25rem; padding: var(--s4) 0; border-bottom: 1px solid var(--border); }
-  @media (min-width: 45em) { .facts div { grid-template-columns: 12rem 1fr; } }
-  .facts dt { font-weight: 600; color: var(--ink); }
-</style>
