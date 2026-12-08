@@ -2,8 +2,7 @@
 import { site, addressLine } from "../data/site";
 const year = 2026;
 const cols = [
-  ["Products", [["eOffice", "/products/eoffice/"], ["Vakpati", "/products/vakpati/"], ["Judgment Search", "/products/judgment-search/"], ["Sampark", "/products/sampark/"], ["Pricing", "/pricing/"], ...(site.playUrl ? [["Get the Android app on Google Play", site.playUrl]] : [])]],
-  ["Company", [["About", "/about/"], ["Security and trust", "/security/"], ["Contact", "/contact/"], ["Book a demo", "/contact/#demo"], ["Log in", site.loginUrl]]],
+  ["Vakpati", [["Overview", "/vakpati/"], ["Medha · AI Research", "/vakpati/#medha"], ["Sampark · Chat", "/vakpati/#sampark"], ["All sections", "/vakpati/#case-diary"], ...(site.playUrl ? [["Get the Android app on Google Play", site.playUrl]] : [])]],
   ["Legal", [["Privacy Policy", "/legal/privacy/"], ["Terms of Service", "/legal/terms/"], ["Refund and Cancellation", "/legal/refunds/"], ["Shipping and Delivery", "/legal/delivery/"], ["Delete your account", "/legal/account-deletion/"], ["Disclaimer", "/legal/disclaimer/"]]],
 ] as const;
 const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin && `CIN ${site.cin}`, site.gstin && `GSTIN ${site.gstin}`].filter(Boolean).join(" · ") : `© ${year} Vakpati Labs. All rights reserved.`;

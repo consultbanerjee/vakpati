@@ -1,12 +1,9 @@
 ---
 import Logo from "./Logo.astro";
 import Icon from "./Icon.astro";
-import Pill from "./Pill.astro";
-import { products } from "../data/products";
 import { site } from "../data/site";
 const path = Astro.url.pathname;
-const nav = [["Pricing", "/pricing/"], ["Security", "/security/"], ["About", "/about/"], ["Contact", "/contact/"]];
-const inProducts = path.startsWith("/products/");
+const nav = [["Vakpati", "/vakpati/"], ["Security", "/security/"], ["About", "/about/"], ["Contact", "/contact/"]];
 ---
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -14,21 +11,6 @@ const inProducts = path.startsWith("/products/");
     <Logo />
     <nav class="nav-desktop" aria-label="Primary">
       <ul class="plain nav-list">
-        <li>
-          <button type="button" class="nav-item nav-btn" popovertarget="products-pop" aria-current={inProducts ? "page" : undefined}>Products <Icon name="chevron-down" class="chev" /></button>
-          <a class="nav-item no-pop" href="/products/" aria-current={inProducts ? "page" : undefined}>Products</a>
-          <div id="products-pop" popover class="pop pop-products">
-            <ul class="plain pop-grid">
-              {products.map((p) => (
-                <li><a class="pop-link" href={`/products/${p.slug}/`} aria-current={path === `/products/${p.slug}/` ? "page" : undefined}>
-                  <span class="pl-top"><span class="pl-name">{p.name}</span><Pill status={p.status} /></span>
-                  <span class="pl-line">{p.menuLine}</span>
-                </a></li>
-              ))}
-            </ul>
-            <a class="link-arrow pop-all" href="/products/">All products <Icon name="arrow-right" /></a>
-          </div>
-        </li>
         {nav.map(([n, h]) => <li><a class="nav-item" href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
       </ul>
       <a class="login" href={site.loginUrl} rel="noopener">Log in</a>
@@ -43,11 +25,6 @@ const inProducts = path.startsWith("/products/");
 </header>
 <div id="site-menu" popover class="pop pop-menu">
   <nav aria-label="Menu">
-    <p class="m-head">Products</p>
-    <ul class="plain m-list m-sub">
-      {products.map((p) => <li><a href={`/products/${p.slug}/`}><span>{p.name}</span><Pill status={p.status} /></a></li>)}
-      <li><a href="/products/">All products</a></li>
-    </ul>
     <ul class="plain m-list">
       {nav.map(([n, h]) => <li><a href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
     </ul>
