@@ -19,11 +19,12 @@ const faq = [
 ];
 const crumbs = [{ name: "Home", href: "/" }, { name: "Vakpati" }];
 ---
-<BaseLayout title="Vakpati — Everything your law office needs, in one software" description="AI research, case diary, judgments, drafting, calendar, tasks, appointments, email, payments, accounts, documents and more." crumbs={crumbs} extraLd={[vakpatiLd, faqLd("/vakpati/", faq)]}>
+<BaseLayout title="Vakpati — 24x7 Law Office: everything your law office needs, in one software" description="Vakpati - 24x7 Law Office for Indian advocates. AI research, case diary, judgments, drafting, calendar, tasks, appointments, email, payments, accounts, documents and more." crumbs={crumbs} extraLd={[vakpatiLd, faqLd("/vakpati/", faq)]}>
   <section class="hero">
     <div class="container center">
-      <p class="eyebrow"><span lang="hi" class="deva">वाक्पति</span> · The complete virtual law office</p>
+      <p class="eyebrow"><span lang="hi" class="deva">वाक्पति</span> · 24x7 Law Office</p>
       <h1>One software in place of ten. <mark class="hl">Always working.</mark></h1>
+      <p class="hero-hi deva" lang="hi">वकील का हर पल का साथी</p>
       <p class="lead">Fourteen sections, one login, one subscription. Here is what each one does for you.</p>
       <nav class="jump" aria-label="Sections">
         {all.map((s) => <a href={`#${s.id}`}>{label(s)}</a>)}
@@ -69,6 +70,7 @@ const crumbs = [{ name: "Home", href: "/" }, { name: "Vakpati" }];
   <CtaBand secondary={{ label: "Contact for price", href: "/contact/#demo" }} />
 </BaseLayout>
 <style>
+  .hero-hi { margin-top: var(--s3); font-size: clamp(1.375rem, 1.2rem + .9vw, 1.875rem); color: var(--gold-text); }
   .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: var(--s6); }
   .jump a { font-size: var(--t-sm); padding: .35rem .75rem; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: var(--ink); text-decoration: none; }
   .jump a:hover { border-color: var(--indigo); }
