@@ -1,0 +1,96 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import Icon from "../components/Icon.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { plans, inr, yearly, gstOf, withGst } from "../data/pricing";
+import { faqLd, eofficeLd } from "../data/ld";
+const paid = plans.filter((p) => p.monthly);
+const rows = paid.flatMap((p) => [["Monthly", p.monthly!], ["Yearly", yearly(p.monthly!)]].map(([b, v]) => ({ plan: p.name, billing: b as string, price: v as number })));
+const compare: [string, string[] | number][] = [
+  ["Users", ["1", "Up to 5", "Up to 15", "15+"]], ["Storage", ["5 GB", "25 GB", "100 GB", "By agreement"]],
+  ["Cases, diary and calendar", 0], ["Cause list and next-date sync", 0], ["Email and in-app alerts", 0],
+  ["WhatsApp hearing alerts", 1], ["GST invoices, TDS and retainers", 1], ["Client portal", 1], ["Judgment search and Landmark tab", 1],
+  ["AI drafting desk and filing prep", 2], ["Time and billing, bank reconciliation", 2], ["Your logo, colours and letterhead", 2],
+  ["White-label name and look", 3], ["Custom forms and workflows", 3], ["Priority WhatsApp support", 3], ["Team training", 3],
+];
+const faq = [
+  { q: "How does the free trial work?", a: "Every plan starts with 7 days free. You pay nothing during the trial. If you do not choose a plan, access ends when the trial ends." },
+  { q: "What does \"metered\" mean?", a: "Court-data lookups and AI drafting have a cost each time they run. Each plan includes an allowance; beyond it you pay the cost, and you always see it before you confirm." },
+  { q: "How does yearly billing work?", a: "You pay for ten months and get twelve. The yearly price is shown beside each plan." },
+  { q: "Is GST included?", a: "Plan prices are shown before GST. The table on this page shows the full amount with 18% GST." },
+  { q: "Can I change plans or add users?", a: "Yes. Write to us and we will move you to the plan that fits. The change applies from your next billing date." },
+  { q: "How do I cancel, and will I get a refund?", a: "Write to us from your registered email. Monthly: no refund for the running month. Yearly: a pro-rata refund if you cancel within 30 days of purchase. Refunds reach the original payment method in 7-10 working days." },
+  { q: "Do you charge per case?", a: "No." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Pricing" }];
+---
+<BaseLayout title="Pricing — eOffice plans from ₹499 a month" description="Solo, Chambers and Firm plans in rupees, with GST shown. No per-case charges. 7-day free trial. Two months free on yearly billing." crumbs={crumbs} extraLd={[eofficeLd, faqLd("/pricing/", faq)]}>
+  <section class="hero">
+    <div class="container center">
+      <p class="eyebrow">eOffice pricing</p>
+      <h1>Simple plans, <mark class="hl">in rupees.</mark></h1>
+      <p class="lead">Every plan starts with a 7-day free trial. No per-case charges. Pay yearly and get two months free. Cancel any time.</p>
+    </div>
+  </section>
+  <section class="section pt-0">
+    <div class="container plans">
+      {plans.map((p) => (
+        <div class={`card plan${p.recommended ? " rec" : ""}`}>
+          {p.recommended && <span class="pill rec">Recommended for small firms</span>}
+          <h2>{p.name}</h2>
+          <p class="for">{p.for}</p>
+          <p class="price">{p.monthly ? <><span class="amt"><span class="inr">₹</span>{inr(p.monthly)}</span><span class="per">/ month + GST</span></> : <span class="amt">Let's talk</span>}</p>
+          <p class="yr">{p.monthly ? <>or <span class="inr">₹</span>{inr(yearly(p.monthly))} a year + GST</> : "Priced by agreement"}</p>
+          <ul>{p.features.map((f) => <li><Icon name="check" />{f}</li>)}</ul>
+          {p.monthly ? <a class={`btn ${p.recommended ? "btn-primary" : "btn-secondary"}`} href="/contact/#demo">Book a demo</a> : <a class="btn btn-secondary" href="mailto:info@vakpatilabs.com?subject=Enterprise%20plan">Write to us</a>}
+        </div>
+      ))}
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="With GST" title="The exact amount, tax included." />
+      <div class="table-wrap" role="region" aria-label="eOffice prices including 18% GST" tabindex="0">
+        <table class="tbl">
+          <caption>eOffice prices including 18% GST</caption>
+          <thead><tr><th scope="col">Plan</th><th scope="col">Billing</th><th scope="col" class="num">Price</th><th scope="col" class="num">GST 18%</th><th scope="col" class="num">You pay</th></tr></thead>
+          <tbody>{rows.map((r) => <tr><th scope="row">{r.plan}</th><td>{r.billing}</td><td class="num"><span class="inr">₹</span>{inr(r.price, 2)}</td><td class="num"><span class="inr">₹</span>{inr(gstOf(r.price), 2)}</td><td class="num"><strong><span class="inr">₹</span>{inr(withGst(r.price), 2)}</strong></td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="small mt-4">Yearly price = ten months' fees for twelve months of service. Enterprise is priced by agreement.</p>
+      <div class="callout mt-6"><Icon name="receipt" /><div><strong>Metered use</strong><p>Court-data lookups and AI drafting are included up to an allowance. Beyond it they are charged at cost, and the cost is shown to you before you use it.</p></div></div>
+    </div>
+  </section>
+  <section class="section compare-sec">
+    <div class="container">
+      <SectionHead eyebrow="Compare" title="Compare plans." />
+      <div class="table-wrap">
+        <table class="tbl compare">
+          <caption>Compare eOffice plans</caption>
+          <thead><tr><th scope="col">Feature</th>{plans.map((p) => <th scope="col" class="text-center">{p.name}</th>)}</tr></thead>
+          <tbody>{compare.map(([f, v]) => <tr><th scope="row">{f}</th>{Array.isArray(v) ? v.map((x) => <td>{x}</td>) : plans.map((_, i) => i >= v ? <td><span class="yes"><Icon name="check" /></span><span class="sr-only">Included</span></td> : <td><span class="no"><Icon name="dash" /></span><span class="sr-only">Not included</span></td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="Billing" title="How billing works." />
+      <div class="grid grid-2">
+        <div class="card"><h3>How you pay</h3><p>Online through Razorpay, in Indian rupees, by the methods offered at checkout. We do not see or store your card number or UPI PIN.</p></div>
+        <div class="card"><h3>GST invoice</h3><p>Every payment gets a GST invoice by email. Give us your GSTIN and it will appear on the invoice.</p></div>
+        <div class="card"><h3>Delivery</h3><p>eOffice is delivered online. Your login details reach you by email within 24 hours of payment, usually at once.</p><p class="more"><a class="link-arrow" href="/legal/delivery/">Shipping and Delivery Policy <Icon name="arrow-right" /></a></p></div>
+        <div class="card"><h3>Cancelling</h3><p>Cancel any time. Monthly plans are not refunded for the running month; yearly plans can be refunded pro rata within 30 days.</p><p class="more"><a class="link-arrow" href="/legal/refunds/">Refund and Cancellation Policy <Icon name="arrow-right" /></a></p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Questions about pricing" />
+      <Faq items={faq} name="faq-pricing" />
+    </div>
+  </section>
+  <CtaBand />
+</BaseLayout>

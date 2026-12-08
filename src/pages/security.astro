@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import Icon from "../components/Icon.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { faqLd } from "../data/ld";
+const faq = [
+  { q: "Where is my data stored?", a: "eOffice's servers and backups are in India. Your documents are in your firm's own Google Drive." },
+  { q: "Can another firm see my matters?", a: "No. Each firm's data is kept separate, and access inside your firm follows the roles you set." },
+  { q: "Do you keep my court login?", a: "No. We do not ask for or store court passwords." },
+  { q: "Do you have ISO 27001 or SOC 2?", a: "Not yet. We will say so here when we do." },
+  { q: "How do I delete my data?", a: "Follow the steps on the <a href=\"/legal/account-deletion/\">account deletion page</a>, or write to us." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Security" }];
+---
+<BaseLayout title="Security and trust — Vakpati Labs" description="Hosted in India, firms kept separate, a full audit trail and no court passwords stored. How Vakpati Labs protects your practice." crumbs={crumbs} extraLd={[faqLd("/security/", faq)]}>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Security and trust</p>
+      <h1>How we protect <mark class="hl">your practice.</mark></h1>
+      <p class="lead">Your firm's work is hosted in India, kept apart from every other firm's, and every change leaves a trail.</p>
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container grid grid-3 pillars">
+      <div class="card"><span class="num">1</span><h2 class="sub mt-4">Hosted in India</h2><ul><li>eOffice's servers are in India.</li><li>Backups run every night.</li><li>Your documents are kept in your firm's own Google Drive, under your firm's Google account.</li></ul></div>
+      <div class="card"><span class="num">2</span><h2 class="sub mt-4">Separate firms, separate data</h2><ul><li>Each firm's data is walled off from every other firm's.</li><li>Inside the firm, access follows roles: people see what their role allows.</li></ul></div>
+      <div class="card"><span class="num">3</span><h2 class="sub mt-4">Nothing happens unseen</h2><ul><li>A full audit trail records who did what, and when.</li><li>We do not store your court passwords.</li><li>Filing is done by you, in your own signed-in session.</li></ul></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container split">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="eyebrow">Responsible AI</p>
+        <h2>The advocate stays in charge.</h2>
+        <p class="mt-5">Vakpati points to the paragraph it relies on so that a person can check it. Its answers and drafts must be verified by an advocate before they are used. When you use an AI feature, the text needed for that request is sent to our AI model provider to produce the answer; the <a href="/legal/privacy/">Privacy Policy</a> explains this.</p>
+      </div>
+      <div class="callout caution"><Icon name="alert" /><div><strong>Verify before you file.</strong><p>AI output can be wrong. Read the judgment and check the citation before you rely on it.</p><p class="mt-4"><a class="link-arrow" href="/legal/disclaimer/">Read the disclaimer <Icon name="arrow-right" /></a></p></div></div>
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container narrow">
+      <SectionHead eyebrow="Plainly" title="What we do not claim." />
+      <ul class="plain checks">
+        <li><Icon name="dash" />We do not yet hold third-party certifications such as ISO 27001 or SOC 2. When we do, they will be listed here.</li>
+        <li><Icon name="dash" />Tools for DPDP Act 2023 privacy requests are on our roadmap; until then, write to us and we handle requests by hand.</li>
+        <li><Icon name="dash" />We publish no uptime figure until we can back it with a public status page.</li>
+      </ul>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container narrow">
+      <SectionHead eyebrow="Disclosure" title="Found a security problem?" />
+      <p>Write to <a href="mailto:info@vakpatilabs.com?subject=Security">info@vakpatilabs.com</a> with the subject "Security". Tell us what you found and how to reproduce it. We will acknowledge your report and keep you informed. Please do not access other people's data or disrupt the service while testing.</p>
+      <p class="mt-4"><a href="/.well-known/security.txt">security.txt</a></p>
+    </div>
+  </section>
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="Your data, your rights" title="Know where you stand." />
+      <div class="grid grid-3">
+        <div class="card linked"><h3><a class="stretch" href="/legal/privacy/">Privacy Policy</a></h3><p>What we collect and why.</p></div>
+        <div class="card linked"><h3><a class="stretch" href="/legal/account-deletion/">Delete your account</a></h3><p>How to delete your account and data.</p></div>
+        <div class="card linked"><h3><a class="stretch" href="/contact/#grievance">Grievance Officer</a></h3><p>info@vakpatilabs.com; we acknowledge within 24 hours.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Security questions" />
+      <Faq items={faq} name="faq-security" />
+    </div>
+  </section>
+  <CtaBand />
+</BaseLayout>

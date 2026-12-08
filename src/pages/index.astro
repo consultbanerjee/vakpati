@@ -1,0 +1,133 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import Icon from "../components/Icon.astro";
+import Pill from "../components/Pill.astro";
+import Orbit from "../components/Orbit.astro";
+import Mock from "../components/Mock.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { products } from "../data/products";
+import { stats, statsNote } from "../data/stats";
+const features = [
+  ["calendar", "Cause list and next dates", "Daily lists matched to your cases, grouped by bench."],
+  ["book", "Case diary", "A running timeline of office, paper and court entries."],
+  ["pen", "AI drafting desk", "Drafts from the client's documents, in the format each court expects."],
+  ["search", "Judgment search", "A private library of Indian judgments with a Landmark tab."],
+  ["receipt", "GST invoicing and billing", "GST invoices, TDS, retainers, receipts and reconciliation."],
+  ["users", "Client portal", "Clients see their matters, dates, documents and invoices. You choose what."],
+];
+const pillars = [
+  ["shield", "Hosted in India", "eOffice's servers and nightly backups are in India; your documents stay in your firm's own Google Drive."],
+  ["lock", "Separate firms, separate data", "Each firm is walled off from every other, with role-based access inside the firm."],
+  ["eye", "Nothing happens unseen", "A full audit trail, and no court passwords stored."],
+];
+---
+<BaseLayout title="Vakpati Labs — Legal software for Indian advocates" description="Legal software for the way Indian courts work: eOffice for the law office, Vakpati legal AI and judgment search. Built with practising advocates.">
+  <section class="hero">
+    <Orbit />
+    <div class="container split">
+      <div class="hero-text">
+        <p class="eyebrow"><span lang="hi" class="deva">वाक्पति</span><span>· Vakpati Labs</span></p>
+        <h1 class="hero-h1">Legal software for the way <mark class="hl">Indian courts</mark> work.</h1>
+        <p class="lead">A law-office system, a legal AI and a judgment library, built with practising advocates of the Calcutta High Court and the Supreme Court.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/contact/#demo">Book a demo <Icon name="arrow-right" /></a>
+          <a class="btn btn-secondary" href="/products/">See the products</a>
+        </div>
+        <p class="meta-line">7-day free trial of eOffice · Hosted in India · Your firm's own branding</p>
+      </div>
+      <Mock kind="desk" />
+    </div>
+  </section>
+
+  <section class="section bg-surface" aria-labelledby="nums">
+    <div class="container">
+      <h2 id="nums" class="sr-only">Vakpati Labs in numbers</h2>
+      <dl class="stats">{stats.map((s) => <div><dt>{s.value}</dt><dd>{s.label}</dd></div>)}</dl>
+      <p class="small stats-note">{statsNote}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="Products" title="Four tools. One law office." lead="Each does one job well. Together they stop the retyping." />
+      <div class="grid grid-2">
+        {products.map((p) => (
+          <article class="card linked pcard">
+            <div class="ic"><Icon name={p.icon} /></div>
+            <div class="top"><h3 class="name"><a class="stretch" href={`/products/${p.slug}/`}>{p.name}</a></h3><Pill status={p.status} /></div>
+            <p class="tag small-tag">{p.tagline}</p>
+            <p>{p.line}</p>
+            <p class="more"><span class="link-arrow">Learn more about {p.name} <Icon name="arrow-right" /></span></p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section night">
+    <div class="container split">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="eyebrow">Vakpati · Legal AI</p>
+        <h2>Ask in plain language. <mark class="hl">See the paragraph.</mark></h2>
+        <p class="lead">Vakpati reads Indian judgments for you. It highlights the paragraph that answers your question, gives the citation, and checks whether a later judgment has overruled it.</p>
+        <ul class="plain checks">
+          <li><Icon name="check" />Research with highlighted paragraphs from Indian judgments</li>
+          <li><Icon name="check" />Overruled citations flagged in red</li>
+          <li><Icon name="check" />Drafts in court-wise formats: petitions, writs, notices, lists of dates, arguments</li>
+          <li><Icon name="check" />Mock hearing that argues both sides</li>
+        </ul>
+        <p class="small mt-5">Vakpati is a research and drafting aid for advocates. It can be wrong. Read the judgment and verify before you rely on it.</p>
+        <div class="actions"><a class="btn btn-gold" href="/products/vakpati/">Meet Vakpati <Icon name="arrow-right" /></a></div>
+      </div>
+      <Mock kind="chat" />
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="eOffice" title="Built around how a court practice really runs." lead="Every module talks to the others. A hearing date flows into the diary, the calendar, the client's WhatsApp and the invoice, without anyone typing it twice." />
+      <div class="grid grid-3">
+        {features.map(([ic, t, d]) => <div class="card"><div class="ic"><Icon name={ic} /></div><h3>{t}</h3><p>{d}</p></div>)}
+      </div>
+      <p class="mt-6"><a class="link-arrow" href="/products/eoffice/">See all of eOffice <Icon name="arrow-right" /></a></p>
+    </div>
+  </section>
+
+  <section class="section clip">
+    <div class="container split">
+      <div class="name-art"><Orbit /><span lang="hi">वाक्पति</span></div>
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="eyebrow">The name</p>
+        <h2>Why Vakpati?</h2>
+        <div class="prose mt-5">
+          <p>Vakpati (<span lang="hi">वाक्पति</span>) is Sanskrit for "Lord of Speech", a name of Brihaspati: teacher of the devas and the planet Jupiter, long associated with counsel, law and wisdom.</p>
+          <p>We took the name because an advocate's work is speech, argument and judgment. We are an Indian company building for Indian courts, where Bharatiya traditions of knowledge meet modern AI.</p>
+          <p class="small">Say it "VAHK-puh-tee".</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="Security and trust" title="How we protect your practice." />
+      <div class="grid grid-3">
+        {pillars.map(([ic, t, d]) => <div class="card"><div class="ic"><Icon name={ic} /></div><h3>{t}</h3><p>{d}</p></div>)}
+      </div>
+      <p class="mt-6"><a class="link-arrow" href="/security/">Read the security page <Icon name="arrow-right" /></a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container narrow center">
+      <SectionHead center eyebrow="Pricing" title="Plans from <span class='inr'>₹</span>499 a month." />
+      <p class="lead center">Solo <span class="inr">₹</span>499 · Chambers <span class="inr">₹</span>1,499 · Firm <span class="inr">₹</span>2,999 a month, plus 18% GST. No per-case charges. Two months free when you pay yearly. Cancel any time.</p>
+      <div class="actions"><a class="btn btn-secondary" href="/pricing/">See pricing</a></div>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>
