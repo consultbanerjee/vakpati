@@ -1,0 +1,90 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import Icon from "../components/Icon.astro";
+import Mock from "../components/Mock.astro";
+import Faq from "../components/Faq.astro";
+import CtaBand from "../components/CtaBand.astro";
+import { spotlight, sections } from "../data/sections";
+import { faqLd, vakpatiLd } from "../data/ld";
+const [medha, sampark] = spotlight;
+const all = [...spotlight, ...sections];
+const faq = [
+  { q: "Is Vakpati one product or many?", a: "One. Every section below comes in a single Vakpati subscription, with one login." },
+  { q: "Which courts does it cover?", a: "Indian courts only. The Supreme Court and the Calcutta High Court come first; coverage of other courts and tribunals is growing. Ask us about yours." },
+  { q: "Does Medha replace an advocate?", a: "No. Medha is a research and drafting aid for legal professionals. Its output must be checked by a qualified advocate." },
+  { q: "Where are my documents kept?", a: "In your firm's own Google Drive. Vakpati's servers and backups are in India, and each firm is walled off from every other. See <a href=\"/security/\">Security</a>." },
+  { q: "Can I use it on my phone?", a: "Yes. Vakpati works in the browser on phone, tablet and computer. An Android app is on the way." },
+  { q: "How much does it cost?", a: "Write to us or book a demo with your office size and needs, and we will send a quotation." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Vakpati" }];
+---
+<BaseLayout title="Vakpati — Everything your law office needs, in one software" description="Medha AI research, Sampark chat, case diary, judgments, drafting, calendar, tasks, appointments, email, payments, accounts, documents and more." crumbs={crumbs} extraLd={[vakpatiLd, faqLd("/vakpati/", faq)]}>
+  <section class="hero">
+    <div class="container center">
+      <p class="eyebrow"><span lang="hi" class="deva">वाक्पति</span> · The complete virtual law office</p>
+      <h1>One software in place of ten. <mark class="hl">Always working.</mark></h1>
+      <p class="lead">Fifteen sections, one login, one subscription. Here is what each one does for you.</p>
+      <nav class="jump" aria-label="Sections">
+        {all.map((s) => <a href={`#${s.id}`}>{s.name} · {s.fn}</a>)}
+      </nav>
+    </div>
+  </section>
+
+  <section class="section night" id="medha">
+    <div class="container split">
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="eyebrow">{medha.name} · {medha.fn}</p>
+        <h2>{medha.tagline}</h2>
+        <p class="lead">{medha.short}</p>
+        <ul class="plain checks">{medha.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
+      </div>
+      <Mock kind="chat" />
+    </div>
+  </section>
+
+  <section class="section" id="sampark">
+    <div class="container split">
+      <Mock kind="phone" />
+      <div>
+        <span class="rule" aria-hidden="true"></span>
+        <p class="eyebrow">{sampark.name} · {sampark.fn}</p>
+        <h2>{sampark.tagline}</h2>
+        <ul class="plain checks">{sampark.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="Inside Vakpati" title="Everything else your office needs." />
+      <div class="grid grid-2 sec-list">
+        {sections.map((s) => (
+          <article class="card" id={s.id}>
+            <div class="ic"><Icon name={s.icon} /></div>
+            <h3>{s.name} · {s.fn}</h3>
+            <p class="tagline-b">{s.tagline}</p>
+            <ul class="plain checks">{s.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Questions about Vakpati" />
+      <Faq items={faq} name="faq-vakpati" />
+    </div>
+  </section>
+  <CtaBand secondary={{ label: "Contact for price", href: "/contact/#demo" }} />
+</BaseLayout>
+<style>
+  .jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: var(--s6); }
+  .jump a { font-size: var(--t-sm); padding: .35rem .75rem; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: var(--ink); text-decoration: none; }
+  .jump a:hover { border-color: var(--indigo); }
+  .tagline-b { font-weight: 600; color: var(--ink); margin-top: var(--s2); }
+  .sec-list .card { scroll-margin-top: 5rem; }
+  #medha, #sampark { scroll-margin-top: 4rem; }
+</style>
