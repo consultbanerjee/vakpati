@@ -9,6 +9,6 @@ export const vakpatiLd = {
   name: "Vakpati", applicationCategory: "BusinessApplication",
   applicationSubCategory: "Law practice management software", operatingSystem: site.playUrl ? "Web, Android" : "Web",
   url: `${site.url}/vakpati/`,
-  description: "The complete virtual law office for Indian advocates: case diary and next-date sync, judgments, Medha AI research, drafting, calendar, tasks, appointments, email, payments, accounts, documents, translation, client portal and Sampark chat.",
+  description: "The complete virtual law office for Indian advocates: case diary and next-date sync, judgments, AI research, drafting, calendar, tasks, appointments, email, payments, accounts, documents, translation, client portal and Sampark chat.",
   publisher: { "@id": `${site.url}/#org` },
 };

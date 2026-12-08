@@ -1,9 +1,10 @@
 // One product: Vakpati. Each section has an Indian name and a plain function name.
+export const label = (s: { name: string; fn: string }) => (s.name ? `${s.name} · ${s.fn}` : s.fn);
 export type Section = { id: string; name: string; fn: string; icon: string; tagline: string; short: string; points: string[] };
 
 export const spotlight: Section[] = [
   {
-    id: "medha", name: "Medha", fn: "AI Research", icon: "chat",
+    id: "ai-research", name: "", fn: "AI Research", icon: "chat",
     tagline: "Your research associate, available day and night.",
     short: "Ask a legal question in plain language and get an answer from Indian judgments and statutes, with citations you can open and check.",
     points: [
@@ -11,16 +12,6 @@ export const spotlight: Section[] = [
       "Points of law, a list of dates, arguments for your side, and what the other side is likely to argue.",
       "Whether a judgment you rely on has been overruled.",
       "A mock hearing that tests your case from both sides before you go to court.",
-    ],
-  },
-  {
-    id: "sampark", name: "Sampark", fn: "Chat", icon: "chat",
-    tagline: "Simple chat, the way it used to be.",
-    short: "One-to-one chat and file sharing between your office, your team and your clients.",
-    points: [
-      "One-to-one chat and file sharing between your office, your team and your clients.",
-      "No ads, no broadcasts, no clutter.",
-      "Clients ask \"What is my next date?\" or \"Send me the order\" and get the answer at once. Anything else comes to you.",
     ],
   },
 ];
@@ -102,9 +93,9 @@ export const sections: Section[] = [
   {
     id: "documents", name: "Kosh", fn: "Documents", icon: "folder",
     tagline: "Every paper in its place, in your own cloud.",
-    short: "Files in your own Google Drive, client by client.",
+    short: "Files in your own cloud drive, client by client.",
     points: [
-      "Every file kept in your own Google Drive, client by client and matter by matter.",
+      "Every file kept in your own cloud drive, client by client and matter by matter.",
       "A shared folder for each client.",
     ],
   },
@@ -131,13 +122,23 @@ export const sections: Section[] = [
 export const replaces: [string, string][] = [
   ["Case management software", "Dainandini"],
   ["A judgment database subscription", "Nirnay"],
-  ["An AI legal research tool", "Medha"],
+  ["An AI legal research tool", "AI Research"],
   ["A drafting tool", "Praroop"],
   ["A business email service", "Patra"],
   ["Appointment booking software", "Samay"],
   ["A payment collection set-up", "Shulk"],
   ["Accounting and invoicing software", "Lekha"],
-  ["Cloud document storage", "Kosh (your own Google Drive)"],
+  ["Cloud document storage", "Kosh"],
   ["A task manager", "Karya"],
-  ["A chat app for clients", "Sampark"],
+];
+
+// Sampark: a separate, free chat app from Vakpati Labs (not part of the Vakpati subscription).
+// Fill a URL when that version is ready; an empty string shows "Coming soon".
+export const samparkApps: { id: string; name: string; note: string; icon: string; url: string }[] = [
+  { id: "web", name: "Use online", note: "In any browser, nothing to install", icon: "globe", url: "" },
+  { id: "windows", name: "Windows PC", note: "Desktop app for Windows 10 and 11", icon: "monitor", url: "" },
+  { id: "mac", name: "Mac", note: "Desktop app for macOS", icon: "monitor", url: "" },
+  { id: "android", name: "Android", note: "Phones and tablets", icon: "phone", url: "" },
+  { id: "iphone", name: "iPhone", note: "For iPhone", icon: "phone", url: "" },
+  { id: "ipad", name: "iPad and tablets", note: "Made for the bigger screen", icon: "tablet", url: "" },
 ];

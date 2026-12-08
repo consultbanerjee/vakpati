@@ -36,7 +36,7 @@
    {
     "n": "6",
     "title": "Why we use personal data",
-    "html": "<p>We use personal data to: (a) create and run your account and provide the Services you ask for; (b) fetch court dates and records for matters you link; (c) send service messages such as hearing alerts, reminders, invoices and security notices by email, in-app notice or WhatsApp, as you choose; (d) bill you and keep accounts and tax records; (e) give support and answer you; (f) keep the Services secure, prevent misuse and fix faults; and (g) meet legal obligations. We do not sell personal data and we do not use it for third-party advertising.</p>\n",
+    "html": "<p>We use personal data to: (a) create and run your account and provide the Services you ask for; (b) fetch court dates and records for matters you link; (c) send service messages such as hearing alerts, reminders, invoices and security notices by email, in-app notice or a messaging app, as you choose; (d) bill you and keep accounts and tax records; (e) give support and answer you; (f) keep the Services secure, prevent misuse and fix faults; and (g) meet legal obligations. We do not sell personal data and we do not use it for third-party advertising.</p>\n",
     "id": "why-we-use-personal-data"
    },
    {
@@ -54,7 +54,7 @@
    {
     "n": "9",
     "title": "Who we share data with",
-    "html": "<p>We share personal data only with:</p>\n<ul>\n<li><em>Service providers who work for us under contract:</em> cloud hosting and backup providers; email, SMS and WhatsApp Business messaging providers; our payment gateway (Razorpay); AI model providers; and support tools.</li>\n<li><em>Google Drive:</em> when your firm connects its own Google account, documents are stored in that firm&#39;s Google Drive under Google&#39;s terms with the firm.</li>\n<li><em>Your firm and people it authorises:</em> for example, a client who is given portal access sees what the firm chooses to show.</li>\n<li><em>Authorities:</em> when the law requires it, or to protect rights, safety and the security of the Services.</li>\n<li><em>A successor:</em> if our business is reorganised or transferred, under the same protections.\nWe do not allow these providers to use your data for their own marketing.</li>\n</ul>\n",
+    "html": "<p>We share personal data only with:</p>\n<ul>\n<li><em>Service providers who work for us under contract:</em> cloud hosting and backup providers; email, SMS and messaging providers; our payment gateway; AI model providers; and support tools.</li>\n<li><em>Your firm&#39;s own cloud storage:</em> when your firm connects its own cloud storage account, documents are stored in that account under the terms between the firm and its storage provider.</li>\n<li><em>Your firm and people it authorises:</em> for example, a client who is given portal access sees what the firm chooses to show.</li>\n<li><em>Authorities:</em> when the law requires it, or to protect rights, safety and the security of the Services.</li>\n<li><em>A successor:</em> if our business is reorganised or transferred, under the same protections.\nWe do not allow these providers to use your data for their own marketing.</li>\n</ul>\n",
     "id": "who-we-share-data-with"
    },
    {
@@ -150,7 +150,7 @@
    {
     "n": "7",
     "title": "Payment and renewal",
-    "html": "<p>Payments are processed by Razorpay. If you have authorised recurring payments, your plan renews automatically at the end of each period, after any pre-debit notice required by Reserve Bank of India rules; you can cancel the authorisation at any time. Otherwise we send a renewal invoice or payment link before the period ends. If a payment fails or remains unpaid for 7 days after the due date, we may suspend the account after notice. We issue a GST invoice for every payment.</p>\n",
+    "html": "<p>Payments are processed by our payment gateway. If you have authorised recurring payments, your plan renews automatically at the end of each period, after any pre-debit notice required by Reserve Bank of India rules; you can cancel the authorisation at any time. Otherwise we send a renewal invoice or payment link before the period ends. If a payment fails or remains unpaid for 7 days after the due date, we may suspend the account after notice. We issue a GST invoice for every payment.</p>\n",
     "id": "payment-and-renewal"
    },
    {
@@ -192,7 +192,7 @@
    {
     "n": "14",
     "title": "Third-party services",
-    "html": "<p>Some features rely on services run by others, such as Google Drive, WhatsApp, email providers and Razorpay. Your use of them is also subject to their terms. We are not responsible for their acts, failures or changes.</p>\n",
+    "html": "<p>Some features rely on services run by others, such as cloud storage, messaging, email and payment providers. Your use of them is also subject to their terms. We are not responsible for their acts, failures or changes.</p>\n",
     "id": "third-party-services"
    },
    {
@@ -360,7 +360,7 @@
    {
     "n": "3",
     "title": "Where you can use it",
-    "html": "<p>Vakpati runs in a web browser on a computer, tablet or phone with an internet connection. An Android app will be available through Google Play when it is listed. Services are offered to customers in India.</p>\n",
+    "html": "<p>Vakpati runs in a web browser on a computer, tablet or phone with an internet connection. Mobile apps will be available through the app stores when they are listed. Services are offered to customers in India.</p>\n",
     "id": "where-you-can-use-it"
    },
    {
@@ -431,9 +431,9 @@
    },
    {
     "n": "7",
-    "title": "Files in Google Drive",
-    "html": "<p>Documents stored in your firm&#39;s own Google Drive stay in that Drive. Deleting your account with us does not delete them; you can remove them in Google Drive yourself.</p>\n",
-    "id": "files-in-google-drive"
+    "title": "Files in your cloud storage",
+    "html": "<p>Documents stored in your firm&#39;s own cloud storage stay there. Deleting your account with us does not delete them; you can remove them from that storage yourself.</p>\n",
+    "id": "files-in-your-cloud-storage"
    },
    {
     "n": "8",
@@ -498,7 +498,7 @@
    {
     "n": "9",
     "title": "Trademarks",
-    "html": "<p>WhatsApp, Google Drive, Google Play and Razorpay are trademarks of their respective owners. Their mention describes how our software works with them and does not imply endorsement.</p>\n",
+    "html": "<p>Names of other companies or products, where any appear, belong to their respective owners. Their mention describes how our software works with them and does not imply endorsement.</p>\n",
     "id": "trademarks"
    },
    {
