@@ -1,4 +1,5 @@
 ---
+import Logo from "./Logo.astro";
 import { site, addressLine } from "../data/site";
 const year = 2026;
 const cols = [
@@ -11,7 +12,7 @@ const legalBits = site.legalName ? [`© ${year} ${site.legalName}.`, site.cin &&
   <div class="container">
     <div class="f-grid">
       <div class="f-brand">
-        <img src="/logo-lockup.svg" width="169" height="36" alt="Vakpati Labs" />
+        <Logo />
         <p class="f-meaning"><span lang="hi" class="deva">वाक्पति</span>: the Lord of Speech</p>
         <p><strong>Vakpati - 24x7 Law Office.</strong><br><span lang="hi" class="deva">वकील का हर पल का साथी</span></p>
         <p>Legal technology from India, built with practising advocates.</p>
