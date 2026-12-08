@@ -3,23 +3,19 @@ import Logo from "./Logo.astro";
 import Icon from "./Icon.astro";
 import { site } from "../data/site";
 const path = Astro.url.pathname;
-const nav = [["Vakpati", "वाक्पति", "/vakpati/"], ["Sampark (free)", "सम्पर्क (निःशुल्क)", "/sampark/"], ["Security", "सुरक्षा", "/security/"], ["About", "परिचय", "/about/"], ["Contact", "संवाद", "/contact/"]];
-const L = (en: string, hi: string) => `<span class="l-en">${en}</span><span class="l-hi deva" lang="hi">${hi}</span>`;
+const nav = [["Vakpati", "/vakpati/"], ["Sampark (free)", "/sampark/"], ["Security", "/security/"], ["About", "/about/"], ["Contact", "/contact/"]];
 ---
 <a class="skip" href="#main">Skip to content</a>
-<input type="checkbox" id="lang-bh" class="lang-cb" aria-label="Show menu in Hindi (भा)" />
 <header class="site-header">
   <div class="container bar">
-    <div class="brand"><Logo /><label for="lang-bh" class="lang-tg" title="English | भारतीय"><span class="t-en">EN</span><span class="t-hi" lang="hi">भा</span></label></div>
+    <Logo />
     <nav class="nav-desktop" aria-label="Primary">
       <ul class="plain nav-list">
-        {nav.map(([n, hi, h]) => <li><a class="nav-item" href={h} aria-current={path === h ? "page" : undefined} set:html={L(n, hi)} /></li>)}
+        {nav.map(([n, h]) => <li><a class="nav-item" href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
       </ul>
-      <a class="login" href={site.loginUrl} rel="noopener" set:html={L("Log in", "प्रवेश")} />
-      <a class="btn btn-primary btn-sm" href="/contact/#demo" set:html={L("Book a demo", "डेमो बुक करें")} />
+      <a class="login" href={site.loginUrl} rel="noopener">Log in</a>
     </nav>
     <div class="nav-mobile">
-      <a class="btn btn-primary btn-sm demo-m" href="/contact/#demo">Book a demo</a>
       <button type="button" class="menu-btn" popovertarget="site-menu" aria-label="Menu"><Icon name="menu" /><span class="menu-word" aria-hidden="true">Menu</span></button>
       <a class="menu-btn no-pop" href="#footer-nav" aria-label="Menu"><Icon name="menu" /><span class="menu-word" aria-hidden="true">Menu</span></a>
     </div>
@@ -27,39 +23,18 @@ const L = (en: string, hi: string) => `<span class="l-en">${en}</span><span clas
 </header>
 <div id="site-menu" popover class="pop pop-menu">
   <nav aria-label="Menu">
-    <div class="m-lang"><span>Language</span><label for="lang-bh" class="lang-tg"><span class="t-en">EN</span><span class="t-hi" lang="hi">भा</span></label></div>
     <ul class="plain m-list">
-      {nav.map(([n, hi, h]) => <li><a href={h} aria-current={path === h ? "page" : undefined} set:html={L(n, hi)} /></li>)}
+      {nav.map(([n, h]) => <li><a href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
     </ul>
     <div class="m-btns">
-      <a class="btn btn-secondary" href={site.loginUrl} rel="noopener" set:html={L("Log in", "प्रवेश")} />
-      <a class="btn btn-primary" href="/contact/#demo" set:html={L("Book a demo", "डेमो बुक करें")} />
+      <a class="btn btn-secondary" href={site.loginUrl} rel="noopener">Log in</a>
+      <a class="btn btn-primary" href="/contact/#demo">Book a demo</a>
     </div>
     <button type="button" class="btn btn-secondary m-close" popovertarget="site-menu" popovertargetaction="hide">Close menu</button>
   </nav>
 </div>
 <style>
   .site-header { position: sticky; top: 0; z-index: 10; height: var(--header-h); background: var(--paper); border-bottom: 1px solid var(--border); }
-  .brand { display: flex; align-items: center; gap: .625rem; min-width: 0; }
-  .name-hi { font-family: var(--font-deva); font-size: 1.25rem; line-height: 1; color: var(--ink); white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; }
-  .name-hi .sep { color: var(--gold-text); font-family: var(--font-ui); font-weight: 300; }
-  .lang-cb { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
-  .lang-tg { display: inline-flex; border: 1px solid var(--gold-text); border-radius: 6px; overflow: hidden; cursor: pointer; font: 600 .75rem/1 var(--font-ui); user-select: none; }
-  .lang-tg span { padding: .3rem .5rem; color: var(--gold-text); }
-  .lang-tg .t-hi { font-family: var(--font-deva); font-weight: 400; font-size: .875rem; padding-block: .2rem; }
-  .lang-tg .t-en, :global(html:has(#lang-bh:checked)) .lang-tg .t-hi { background: var(--gold-text); color: var(--paper); }
-  :global(html:has(#lang-bh:checked)) .lang-tg .t-en { background: none; color: var(--gold-text); }
-  :global(html:has(#lang-bh:focus-visible)) .lang-tg { outline: 2px solid var(--link); outline-offset: 2px; }
-  :global(.l-hi) { display: none; }
-  :global(html:has(#lang-bh:checked) .l-en) { display: none; }
-  :global(html:has(#lang-bh:checked) .l-hi) { display: inline; font-family: var(--font-deva); }
-  @media (max-width: 26em) { .name-hi { display: none; } }
-  .lang-tg { flex-shrink: 0; }
-  .brand :global(.logo) { min-width: 0; flex-shrink: 1; }
-  .brand :global(.logo-svg) { max-width: 100%; }
-  @media (max-width: 29.99em) { .brand .lang-tg { display: none; } }
-  .m-lang { display: flex; align-items: center; justify-content: space-between; min-height: 48px; border-bottom: 1px solid var(--border); font-weight: 500; color: var(--ink); }
-  @media (min-width: 64em) and (max-width: 74.99em) { .name-hi { font-size: 1.0625rem; } .brand { gap: .5rem; } }
   .bar { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
   .nav-desktop { display: flex; align-items: center; gap: 1.25rem; height: 100%; }
   .nav-list { display: flex; align-items: stretch; height: 100%; }
