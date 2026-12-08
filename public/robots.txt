@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vakpatilabs.com/sitemap-index.xml
