@@ -1,14 +1,10 @@
 # Vakpati Labs
 > Indian legal-technology and AI software company in New Town, Kolkata. Vakpati Labs is a software company; it does not practise law or give legal advice.
 
-## Products
-- [eOffice](https://vakpatilabs.com/products/eoffice/): law-office software for Indian advocates and law firms. Status: live. Plans from INR 499 a month plus GST.
-- [Vakpati](https://vakpatilabs.com/products/vakpati/): legal AI for Indian law, for advocates. Status: live inside eOffice; standalone coming soon.
-- [Judgment Search](https://vakpatilabs.com/products/judgment-search/): search of 3 lakh+ Indian judgments. Status: live inside eOffice; standalone coming soon.
-- [Sampark](https://vakpatilabs.com/products/sampark/): private one-to-one chat for firms and clients. Status: coming soon.
+## Product
+- [Vakpati](https://vakpatilabs.com/vakpati/): the complete virtual law office for Indian advocates, in one software. Sections: Medha (AI research), Sampark (chat), Dainandini (case diary and next-date sync), Nirnay (judgments), Praroop (drafting), Panchang (calendar), Karya (tasks), Samay (appointments), Patra (email), Shulk (payments), Lekha (accounts), Kosh (documents in the firm's own Google Drive), Vidhi (acts and rules), Anuvad (translation), Pakshkar (client portal). Price on request.
 
 ## Company
-- [Pricing](https://vakpatilabs.com/pricing/)
 - [Security and trust](https://vakpatilabs.com/security/)
 - [About](https://vakpatilabs.com/about/)
 - [Contact](https://vakpatilabs.com/contact/): info@vakpatilabs.com
