@@ -2,7 +2,6 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "../components/Icon.astro";
 import { site, addressLine } from "../data/site";
-const demo = "mailto:info@vakpatilabs.com?subject=Demo%20request&body=Name%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0ACity%3A%20%0D%0ANumber%20of%20users%3A%20%0D%0ACourts%20you%20appear%20in%3A%20%0D%0APreferred%20day%20and%20time%3A%20%0D%0A";
 const crumbs = [{ name: "Home", href: "/" }, { name: "Contact" }];
 const office = { "@type": "ProfessionalService", "@id": `${site.url}/#office`, name: "Vakpati Labs",
   description: "Office of Vakpati Labs, a legal-technology and AI software company. Vakpati Labs does not provide legal services.",
@@ -10,40 +9,39 @@ const office = { "@type": "ProfessionalService", "@id": `${site.url}/#office`, n
   areaServed: { "@type": "Country", name: "India" },
   address: { "@type": "PostalAddress", addressLocality: "New Town, Kolkata", addressRegion: "West Bengal", addressCountry: "IN" } };
 ---
-<BaseLayout title="Contact Vakpati Labs — Book a demo" description="Write to Vakpati Labs in New Town, Kolkata, or book a short demo of Vakpati. Email info@vakpatilabs.com." crumbs={crumbs} pageType="ContactPage" extraLd={[office]}>
-  <section class="hero">
-    <div class="container">
+<BaseLayout title="Contact Vakpati Labs" description="Contact Vakpati Labs, New Town, Kolkata: address, WhatsApp and email, and our Grievance Officer." crumbs={crumbs} pageType="ContactPage" extraLd={[office]}>
+  <section class="section c-page">
+    <div class="container c-wrap">
       <p class="eyebrow">Contact</p>
-      <h1>Talk <mark class="hl">to us.</mark></h1>
-      <p class="lead">A demo of Vakpati, a price quotation, or a plain question. Write to us and a person will reply.</p>
-    </div>
-  </section>
-  <section class="section pt-0">
-    <div class="container contact-grid">
-      <div class="card" id="demo">
-        <h2 class="sub">Book a demo</h2>
-        <p class="mt-4">A short session, with the kind of matters you actually handle. Send us these details and we will propose a time.</p>
-        <ul class="demo-list"><li>Your name</li><li>Firm or chamber</li><li>City</li><li>Number of users</li><li>Courts you appear in</li><li>Preferred day and time</li></ul>
-        <div class="actions"><a class="btn btn-primary" href={demo}>Email a demo request <Icon name="arrow-right" /></a></div>
-        <p class="small mt-4">No mail app on this device? Write to <a href={`mailto:${site.email}`}><strong>{site.email}</strong></a> from any email account.</p>
-      </div>
-      <div class="stack">
-        <div class="card"><div class="icon-row"><Icon name="mail" /><h2 class="h3">Write to us</h2></div><p><a href={`mailto:${site.email}`}>{site.email}</a></p><p class="small">For sales, support and everything else.</p></div>
-        <div class="card"><div class="icon-row"><Icon name="pin" /><h2 class="h3">Office</h2></div><p>Vakpati Labs, {addressLine}</p><p class="small">Visits by appointment.</p></div>
-        {site.whatsapp && <div class="card"><div class="icon-row"><Icon name="chat" /><h2 class="h3">WhatsApp</h2></div><p><a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener">{site.whatsapp}</a></p><p class="small">Messages only - no calls.</p></div>}
-        {site.phone && <div class="card"><div class="icon-row"><Icon name="chat" /><h2 class="h3">Phone</h2></div><p><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></p></div>}
-        <div class="card"><h2 class="h3">Already a customer?</h2><p class="mt-4"><a class="link-arrow" href={site.loginUrl} rel="noopener">Log in <Icon name="arrow-right" /></a></p><p class="mt-4"><a class="link-arrow" href="/legal/account-deletion/">Delete your account <Icon name="arrow-right" /></a></p></div>
-      </div>
-    </div>
-  </section>
-  <section class="section bg-surface" id="grievance">
-    <div class="container narrow">
-      <span class="rule" aria-hidden="true"></span>
-      <h2>Grievance Officer</h2>
-      <p class="mt-5">If you have a complaint about our services, your data or anything on this site, write to: <strong>{site.grievanceOfficerName ? `${site.grievanceOfficerName}, ` : ""}Grievance Officer, Vakpati Labs, New Town, Kolkata</strong> · <a href="mailto:info@vakpatilabs.com?subject=Grievance"><strong>{site.email}</strong></a> (subject: "Grievance"). We acknowledge every complaint within 24 hours and aim to resolve it within 15 days.</p>
+      <h1 class="c-h1">Contact us</h1>
+
+      <ul class="plain c-list">
+        <li><span class="c-ic"><Icon name="pin" /></span><span><span class="c-k">Address</span>Vakpati Labs, {addressLine}<span class="c-note">Visits by appointment.</span></span></li>
+        {site.whatsapp && <li><span class="c-ic"><Icon name="chat" /></span><span><span class="c-k">WhatsApp</span><a href={`https://wa.me/${site.whatsapp.replace(/\D/g, "")}`} rel="noopener">{site.whatsapp}</a><span class="c-note">Messages only, no calls.</span></span></li>}
+        {site.phone && <li><span class="c-ic"><Icon name="chat" /></span><span><span class="c-k">Phone</span><a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a></span></li>}
+        <li><span class="c-ic"><Icon name="mail" /></span><span><span class="c-k">Email</span><a href={`mailto:${site.email}`}>{site.email}</a></span></li>
+      </ul>
+
+      <h2 id="grievance" class="c-h2">Grievance Officer</h2>
+      <ul class="plain c-list">
+        <li><span class="c-ic"><Icon name="users" /></span><span><span class="c-k">Name</span>{site.grievanceOfficerName ? `${site.grievanceOfficerName}, ` : ""}Grievance Officer, Vakpati Labs</span></li>
+        <li><span class="c-ic"><Icon name="mail" /></span><span><span class="c-k">Email</span><a href={`mailto:${site.email}?subject=Grievance`}>{site.email}</a><span class="c-note">Subject: "Grievance"</span></span></li>
+        <li><span class="c-ic"><Icon name="pin" /></span><span><span class="c-k">Address</span>Vakpati Labs, {addressLine}</span></li>
+        <li><span class="c-ic"><Icon name="calendar" /></span><span><span class="c-k">Response</span>Acknowledged within 24 hours; resolved within 15 days.</span></li>
+      </ul>
     </div>
   </section>
 </BaseLayout>
 <style>
-  .h3 { font: 600 var(--t-h3)/1.3 var(--font-ui); color: var(--ink); max-width: none; }
+  .c-wrap { max-width: 40rem; }
+  .c-h1 { font-size: var(--t-h2); margin-top: var(--s2); }
+  .c-h2 { font-size: var(--t-h2s); margin-top: var(--s7); }
+  .c-list { margin-top: var(--s5); border: 1px solid var(--border); border-radius: var(--r-card); background: #fff; }
+  .c-list li { display: flex; gap: var(--s4); align-items: flex-start; padding: var(--s4) var(--s5); border-top: 1px solid var(--border); line-height: 1.5; }
+  .c-list li:first-child { border-top: 0; }
+  .c-ic { flex: none; display: inline-flex; width: 1.25rem; height: 1.25rem; margin-top: .15rem; color: var(--gold-text); }
+  .c-ic :global(svg) { width: 100%; height: 100%; }
+  .c-k { display: block; font-size: var(--t-xs); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .c-note { display: block; font-size: var(--t-sm); color: var(--muted); }
+  .c-list a { font-weight: 600; }
 </style>
