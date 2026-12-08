@@ -2,7 +2,7 @@
 > Indian legal-technology and AI software company in New Town, Kolkata. Vakpati Labs is a software company; it does not practise law or give legal advice.
 
 ## Product
-- [Vakpati](https://vakpatilabs.com/vakpati/): the complete virtual law office for Indian advocates, in one software. Sections: AI research, Dainandini (case diary and next-date sync), Nirnay (judgments), Praroop (drafting), Panchang (calendar), Karya (tasks), Samay (appointments), Patra (email), Shulk (payments), Lekha (accounts), Kosh (documents in the firm's own cloud drive), Vidhi (acts and rules), Anuvad (translation), Pakshkar (client portal). Price on request.
+- [Vakpati](https://vakpatilabs.com/vakpati/): Vakpati - 24x7 Law Office (वकील का हर पल का साथी): the complete law office for Indian advocates, in one software. Wherever you go, your office goes with you. Sections: AI research, Dainandini (case diary and next-date sync), Nirnay (judgments), Praroop (drafting), Panchang (calendar), Karya (tasks), Samay (appointments), Patra (email), Shulk (payments), Lekha (accounts), Kosh (documents in the firm's own cloud drive), Vidhi (acts and rules), Anuvad (translation), Pakshkar (client portal). Price on request.
 - [Sampark](https://vakpatilabs.com/sampark/): a free, simple one-to-one chat app from Vakpati Labs, for web, computer, phone and tablet. Coming soon.
 
 ## Company
