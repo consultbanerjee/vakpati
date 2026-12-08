@@ -1,0 +1,38 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import legal from "../../data/legal.json";
+import { site } from "../../data/site";
+export function getStaticPaths() {
+  return Object.keys(legal).map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+const page = (legal as any)[slug];
+const meta: Record<string, [string, string]> = {
+  privacy: ["Privacy Policy — Vakpati Labs", "How Vakpati Labs collects, uses, stores and protects personal data, your rights under the DPDP Act 2023 and how to reach our Grievance Officer."],
+  terms: ["Terms of Service — Vakpati Labs", "The terms that govern your use of eOffice, Vakpati, Judgment Search, Sampark and the Vakpati Labs website."],
+  refunds: ["Refund and Cancellation Policy — Vakpati Labs", "How to cancel a Vakpati Labs plan, when refunds apply to monthly and yearly plans, and how long refunds take."],
+  delivery: ["Shipping and Delivery Policy — Vakpati Labs", "Vakpati Labs delivers software online. No physical goods are shipped. Access details arrive by email within 24 hours."],
+  "account-deletion": ["Delete your account and data — Vakpati Labs", "How to delete your eOffice or Sampark account and data with Vakpati Labs: steps, what is deleted, what is kept and how long it takes."],
+  disclaimer: ["Disclaimer — Vakpati Labs", "Vakpati Labs is a software company. It does not practise law or give legal advice. AI output and court data must be verified."],
+};
+const legalClause = site.legalName ? ` (${site.legalName}${site.cin ? `, CIN ${site.cin}` : ""})` : "";
+const sections = page.sections.map((s: any, i: number) => ({ ...s, html: (slug === "account-deletion" && i === 0 ? s.html.replace("<ol>", '<ol class="steps-big">') : s.html).replace(/^<p>Vakpati Labs is a software company/, `<p>Vakpati Labs${legalClause} is a software company`) }));
+const crumbs = [{ name: "Home", href: "/" }, { name: "Legal" }, { name: page.title }];
+---
+<BaseLayout title={meta[slug][0]} description={meta[slug][1]} crumbs={crumbs} dateModified={site.legalUpdated}>
+  <article class="legal container">
+    <h1>{page.title}</h1>
+    <p class="small updated">Last updated: {site.legalUpdatedText}</p>
+    <div class="legal-grid">
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>{sections.map((s: any) => <li><a href={`#${s.id}`}>{s.n}. {s.title}</a></li>)}</ol>
+      </nav>
+      <div class="article">
+        <p class="intro" set:html={page.intro} />
+        {sections.map((s: any) => <div><h2 id={s.id}>{s.n}. {s.title}</h2><Fragment set:html={s.html} /></div>)}
+        <div class="contact-block"><p><strong>Contact.</strong> Vakpati Labs, New Town, Kolkata, West Bengal, India. Email: <a href="mailto:info@vakpatilabs.com">info@vakpatilabs.com</a>. Grievance Officer: {site.grievanceOfficerName ? `${site.grievanceOfficerName}, ` : ""}Grievance Officer, Vakpati Labs, New Town, Kolkata, <a href="mailto:info@vakpatilabs.com?subject=Grievance">info@vakpatilabs.com</a>.</p></div>
+      </div>
+    </div>
+  </article>
+</BaseLayout>
