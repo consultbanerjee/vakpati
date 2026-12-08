@@ -1,0 +1,18 @@
+---
+import Orbit from "./Orbit.astro";
+import Icon from "./Icon.astro";
+const { title = "See it with your own cases.", text = "A short demo of eOffice and Vakpati, on the kind of matters you actually handle.",
+  primary = { label: "Book a demo", href: "/contact/#demo" }, secondary = { label: "Write to us", href: "mailto:info@vakpatilabs.com" } } = Astro.props;
+---
+<section class="cta-band night section" aria-labelledby="cta-h">
+  <Orbit />
+  <div class="container">
+    <span class="rule" aria-hidden="true"></span>
+    <h2 id="cta-h">{title}</h2>
+    <p class="lead">{text}</p>
+    <div class="actions">
+      <a class="btn btn-gold" href={primary.href}>{primary.label} <Icon name="arrow-right" /></a>
+      <a class="btn btn-ghost-night" href={secondary.href}>{secondary.label}</a>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,8 @@
+---
+const { class: cls = "" } = Astro.props;
+---
+<svg class={`orbit ${cls}`} viewBox="0 0 600 600" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-opacity=".15" stroke-width="1.25"><circle cx="300" cy="300" r="120"/><circle cx="300" cy="300" r="180"/><circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="298"/></g><g class="moons"><circle cx="437.9" cy="184.3" r="4.5"/><circle cx="74.5" cy="217.9" r="4.5"/><circle cx="326" cy="596.9" r="4.5"/></g></svg>
+<style>
+  .moons { fill: #C8932E; }
+  :global(.night) .moons { fill: #E5B65A; }
+</style>

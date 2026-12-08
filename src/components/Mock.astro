@@ -1,0 +1,198 @@
+---
+import Icon from "./Icon.astro";
+const { kind, caption = "Illustration with sample data." } = Astro.props;
+const labels: Record<string, string> = {
+  desk: "Illustration of the eOffice cause list for tomorrow with three sample matters, and a case diary card with three entries.",
+  causelist: "Illustration of the eOffice cause list for tomorrow with three sample matters.",
+  chat: "Illustration of the Vakpati chat: a question about interim injunctions, a short answer, and two citation cards, one marked overruled.",
+  search: "Illustration of judgment search: a search box, a list of results and a reading pane with highlighted lines.",
+  docs: "Illustration of a filing set: the petition and three annexures in date order, with index and page numbers added.",
+  phone: "Illustration of the Sampark chat on a phone: a message from an advocate's office about a hearing date and the client's reply.",
+};
+const cap = kind === "chat" ? "Illustration of the interface with sample data. Not a real search result." : caption;
+---
+<figure class={`mock mock-${kind}`} role="img" aria-label={labels[kind]}>
+  <div aria-hidden="true" class="mock-inner">
+  {(kind === "desk" || kind === "causelist") && (
+    <div class="mock-frame cl">
+      <div class="tbar"><i></i><i></i><i></i><span>Today's cause list</span></div>
+      <div class="cl-sub"><b>Tomorrow · 6 matters listed</b><span class="chip">Synced overnight</span></div>
+      <div class="row hlrow"><div><span class="mono">WPA 1234 of 2026</span><span class="m2">Calcutta High Court · Court 14 · Item 27</span></div><span class="chip">Mention</span></div>
+      <div class="row"><div><span class="mono">SA 255 of 2023</span><span class="m2">DRT-2 Kolkata · Next date 14 Jul</span></div><span class="chip ok">Listed</span></div>
+      <div class="row"><div><span class="mono">Complaint 442 of 2019</span><span class="m2">CJM Alipore · Evidence</span></div><span class="chip due">Reply due in 3 days</span></div>
+      <div class="sk-rows"><span class="sk" style="--w:86%;--o:.6"></span><span class="sk" style="--w:70%;--o:.4"></span><span class="sk" style="--w:78%;--o:.2"></span></div>
+    </div>
+  )}
+  {kind === "desk" && (
+    <div class="diary">
+      <div class="d-head"><b>Case diary</b><span class="mono">WPA 1234 of 2026</span></div>
+      <ul>
+        <li><span class="chip">Court</span><span>Mentioned. Listed for hearing.</span></li>
+        <li><span class="chip">Office</span><span>Affidavit drafted for review.</span></li>
+        <li><span class="chip">Paper</span><span>Certified copy received.</span></li>
+      </ul>
+    </div>
+  )}
+  {kind === "chat" && (
+    <div class="mock-frame night-frame chat">
+      <div class="tbar"><i></i><i></i><i></i><span>Vakpati</span></div>
+      <div class="chat-body">
+        <p class="q">What is the test for an ad-interim injunction under Order XXXIX?</p>
+        <div class="a"><p>Three things are weighed:</p><ul><li>A prima facie case</li><li>Balance of convenience</li><li>Irreparable injury</li></ul></div>
+        <div class="cite"><div class="chips"><span class="chip n">Supreme Court of India</span><span class="chip n mono">Para 14</span></div><span class="sk" style="--w:70%"></span><span class="sk" style="--w:96%"></span><span class="sk hl-n" style="--w:88%"></span><span class="sk" style="--w:64%"></span></div>
+        <div class="cite"><div class="chips"><span class="chip n">High Court</span><span class="chip over"><Icon name="alert" />Overruled</span></div><span class="sk strike" style="--w:62%"></span><span class="sk" style="--w:90%"></span></div>
+      </div>
+      <div class="ask"><span>Ask about Indian law</span><b><Icon name="arrow-right" /></b></div>
+    </div>
+  )}
+  {kind === "search" && (
+    <div class="mock-frame srch">
+      <div class="tbar"><i></i><i></i><i></i><span>Judgment search</span></div>
+      <div class="s-top"><div class="field"><Icon name="search" /><span>limitation condonation sufficient cause</span></div><div class="tabs"><span class="on">All</span><span>Landmark</span></div></div>
+      <div class="s-cols">
+        <div class="results">
+          <div class="res sel"><span class="chip">Supreme Court</span><span class="sk" style="--w:90%"></span><span class="sk" style="--w:40%"></span><span class="sk" style="--w:80%"></span></div>
+          <div class="res"><div class="chips"><span class="chip">Supreme Court</span><span class="chip lm">Landmark</span></div><span class="sk" style="--w:84%"></span><span class="sk" style="--w:36%"></span></div>
+          <div class="res"><span class="chip">Calcutta High Court</span><span class="sk" style="--w:76%"></span><span class="sk" style="--w:42%"></span></div>
+        </div>
+        <div class="pane"><span class="sk" style="--w:50%"></span><span class="sk" style="--w:36%"></span><span class="sk gap" style="--w:96%"></span><span class="sk" style="--w:100%"></span><span class="sk" style="--w:92%"></span><span class="sk hl" style="--w:98%"></span><span class="sk hl" style="--w:84%"></span><span class="sk" style="--w:94%"></span><span class="sk" style="--w:70%"></span></div>
+      </div>
+    </div>
+  )}
+  {kind === "docs" && (
+    <div class="mock-frame docs">
+      <div class="tbar"><i></i><i></i><i></i><span>Filing set</span></div>
+      <ul>
+        <li><Icon name="file" /><span>Petition.pdf</span><em class="mono">1 file</em></li>
+        <li><Icon name="file" /><span>Annexure P-1.pdf</span><em class="mono">in date order</em></li>
+        <li><Icon name="file" /><span>Annexure P-2.pdf</span><em class="mono">in date order</em></li>
+        <li><Icon name="file" /><span>Annexure P-3.pdf</span><em class="mono">in date order</em></li>
+        <li><Icon name="layers" /><span>Index and page numbers</span><span class="chip ok">Ready</span></li>
+      </ul>
+      <div class="foot"><span>Filing set · within the forum's size limit</span><span class="track"><i></i></span></div>
+    </div>
+  )}
+  {kind === "phone" && (
+    <div class="phone">
+      <span class="chip due soon-tag">Coming soon</span>
+      <div class="p-head"><span class="av">A</span><b>Advocate's office</b><Icon name="lock" /></div>
+      <div class="p-body">
+        <p class="in">The hearing has moved to 14 July. The order is in your portal.</p>
+        <p class="out">Thank you. I will be there.</p>
+      </div>
+      <div class="p-input"></div>
+    </div>
+  )}
+  </div>
+  <figcaption>{cap}</figcaption>
+</figure>
+
+<style>
+  .mock { margin: 0; width: 100%; }
+  .mock-inner { position: relative; }
+  figcaption { font-size: var(--t-sm); color: var(--muted); text-align: center; margin-top: var(--s3); }
+  :global(.night) figcaption { color: var(--night-muted); }
+  .mock-frame { background: #fff; border: 1px solid var(--border); border-radius: var(--r-frame); box-shadow: var(--sh-2); overflow: hidden; font: 400 13px/1.4 var(--font-ui); color: var(--ink-2); }
+  .tbar { height: 40px; display: flex; align-items: center; gap: 6px; padding: 0 14px; background: var(--surface); border-bottom: 1px solid var(--border); position: relative; }
+  .tbar i { width: 8px; height: 8px; border-radius: 50%; background: var(--border); }
+  .tbar span { position: absolute; left: 0; right: 0; text-align: center; font: 600 13px/1 var(--font-ui); color: var(--ink-2); }
+  .mono { font: 500 12px/1.3 var(--font-mono); color: var(--ink); }
+  .chip { display: inline-flex; align-items: center; gap: 4px; height: 22px; padding: 0 8px; border-radius: var(--r-chip); font: 600 11.5px/1 var(--font-ui); color: var(--ink-2); background: var(--surface-2); white-space: nowrap; }
+  .chip.ok { color: var(--success); background: var(--success-bg); }
+  .chip.due { color: var(--soon); background: var(--soon-bg); }
+  .chip.lm { color: var(--gold-text); background: var(--soon-bg); }
+  .chip :global(.i) { width: 13px; height: 13px; }
+  .sk { display: block; height: 8px; border-radius: 4px; background: var(--border); width: var(--w, 100%); opacity: var(--o, 1); margin-top: 8px; }
+  .sk.hl { box-shadow: 0 0 0 4px var(--hl); background: #d8c48c; }
+
+  /* cause list */
+  .mock-desk .mock-inner, .mock-causelist .mock-inner { }
+  .mock-desk { max-width: 38rem; margin-inline: auto; }
+  .mock-desk .mock-inner { margin-bottom: 9%; }
+  @media (max-width: 29.99em) { .mock-desk .mock-inner { margin-bottom: 0; } }
+  .mock-causelist { max-width: 34rem; margin-inline: auto; }
+  .cl { aspect-ratio: 17 / 11; }
+  .mock-desk .cl { aspect-ratio: 19 / 14; }
+  .cl-sub { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+  .cl-sub b { font: 600 14px/1.3 var(--font-ui); color: var(--ink); }
+  .row { display: grid; grid-template-columns: 1fr auto; gap: 8px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--border); }
+  .row div { display: grid; gap: 2px; min-width: 0; }
+  .m2 { font-size: 13px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hlrow { background: linear-gradient(var(--hl), var(--hl)); }
+  .sk-rows { padding: 6px 16px; }
+  .diary { position: absolute; right: -2%; bottom: -8%; width: 46%; background: #fff; border: 1px solid var(--border); border-radius: 12px; box-shadow: var(--sh-2); padding: 12px 14px; font: 400 12.5px/1.35 var(--font-ui); color: var(--ink-2); }
+  @media (min-width: 64em) { .diary { right: -6%; } }
+  @media (max-width: 29.99em) { .diary { display: none; } }
+  .d-head { display: flex; flex-direction: column; gap: 2px; margin-bottom: 8px; }
+  .d-head b { font: 600 13px/1.2 var(--font-ui); color: var(--ink); }
+  .diary ul { list-style: none; padding: 0 0 0 14px; margin: 0; border-left: 1px solid var(--border); display: grid; gap: 8px; }
+  .diary li { display: grid; gap: 3px; position: relative; }
+  .diary li::before { content: ""; position: absolute; left: -18px; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--indigo); }
+  .diary .chip { justify-self: start; }
+
+  /* chat */
+  .mock-chat { max-width: 34rem; margin-inline: auto; }
+  .night-frame { background: var(--night-2); border-color: var(--night-border); color: var(--night-text); }
+  .night-frame .tbar { background: var(--night); border-color: var(--night-border); }
+  .night-frame .tbar i { background: var(--night-border); }
+  .night-frame .tbar span { color: var(--night-text); }
+  .chat { aspect-ratio: 17 / 16; display: flex; flex-direction: column; }
+  .chat-body { padding: 16px; display: grid; gap: 12px; flex: 1; align-content: start; overflow: hidden; font-size: 13.5px; }
+  .q { justify-self: end; max-width: 80%; background: var(--indigo); color: var(--night-text); padding: 10px 12px; border-radius: 12px 12px 4px 12px; }
+  .a ul { margin: 4px 0 0; padding-left: 18px; }
+  .cite { background: var(--night); border: 1px solid var(--night-border); border-radius: 8px; padding: 12px; }
+  .cite .sk, .srch .sk { margin-top: 7px; }
+  .night-frame .sk { background: var(--night-border); }
+  .night-frame .sk.hl-n { background: #6b6040; box-shadow: 0 0 0 4px var(--hl-night), -6px 0 0 2px var(--gold-light); }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip.n { color: var(--night-text); background: var(--night-border); }
+  .chip.over { color: var(--danger-night); background: transparent; border: 1px solid var(--danger-night); }
+  .sk.strike { position: relative; }
+  .sk.strike::after { content: ""; position: absolute; left: -2px; right: -2px; top: 3.5px; height: 1px; background: var(--danger-night); }
+  .ask { margin: 0 16px 16px; height: 42px; border: 1px solid var(--night-border); border-radius: 21px; display: flex; align-items: center; justify-content: space-between; padding: 0 5px 0 16px; color: var(--night-muted); }
+  .ask b { width: 32px; height: 32px; border-radius: 50%; background: var(--gold-light); color: var(--ink); display: grid; place-items: center; }
+  .ask :global(.i) { width: 18px; height: 18px; }
+
+  /* search */
+  .mock-search { max-width: 38rem; margin-inline: auto; }
+  .srch { aspect-ratio: 19 / 13; display: flex; flex-direction: column; }
+  .s-top { padding: 12px 14px 0; border-bottom: 1px solid var(--border); }
+  .field { height: 40px; border: 1.5px solid var(--control-border); border-radius: 8px; display: flex; align-items: center; gap: 8px; padding: 0 10px; color: var(--ink); }
+  .field :global(.i) { width: 18px; height: 18px; color: var(--muted); }
+  .tabs { display: flex; gap: 16px; padding-top: 10px; font-weight: 600; color: var(--muted); }
+  .tabs span { padding-bottom: 8px; }
+  .tabs .on { color: var(--ink); box-shadow: inset 0 -2px 0 var(--indigo); }
+  .s-cols { display: grid; flex: 1; min-height: 0; }
+  @media (min-width: 30em) { .s-cols { grid-template-columns: 5fr 6fr; } }
+  .results { border-right: 1px solid var(--border); overflow: hidden; }
+  .res { padding: 10px 14px; border-bottom: 1px solid var(--border); }
+  .res.sel { background: var(--surface); box-shadow: inset 3px 0 0 var(--indigo); }
+  .pane { padding: 12px 16px; overflow: hidden; }
+  .pane .gap { margin-top: 16px; }
+  @media (max-width: 29.99em) { .pane { display: none; } }
+
+  /* docs */
+  .mock-docs { max-width: 32rem; margin-inline: auto; }
+  .docs { aspect-ratio: 16 / 11; display: flex; flex-direction: column; }
+  .docs ul { list-style: none; margin: 0; padding: 4px 0; flex: 1; }
+  .docs li { display: flex; align-items: center; gap: 10px; padding: 10px 16px; border-bottom: 1px solid var(--border); color: var(--ink); }
+  .docs li :global(.i) { width: 18px; height: 18px; color: var(--indigo); }
+  .docs li span:not(.chip) { flex: 1; }
+  .docs em { font-style: normal; color: var(--muted); }
+  .foot { background: var(--surface); padding: 12px 16px; display: grid; gap: 8px; font-size: 12.5px; }
+  .track { height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+  .track i { display: block; width: 72%; height: 100%; background: var(--indigo); }
+
+  /* phone */
+  .mock-phone { display: grid; justify-items: center; }
+  .phone { position: relative; width: 17.5rem; max-width: 100%; aspect-ratio: 9 / 17; border: 8px solid var(--ink); border-radius: 2rem; background: #fff; box-shadow: var(--sh-2); display: flex; flex-direction: column; overflow: visible; font: 400 13px/1.45 var(--font-ui); }
+  .soon-tag { position: absolute; top: -12px; right: -14px; }
+  .p-head { display: flex; align-items: center; gap: 8px; padding: 22px 12px 12px; background: var(--surface); border-radius: 1.4rem 1.4rem 0 0; color: var(--ink); }
+  .p-head b { flex: 1; font-weight: 600; }
+  .p-head :global(.i) { width: 16px; height: 16px; color: var(--muted); }
+  .av { width: 28px; height: 28px; border-radius: 50%; background: var(--indigo); color: var(--paper); display: grid; place-items: center; font-weight: 600; }
+  .p-body { flex: 1; padding: 14px 12px; display: grid; gap: 10px; align-content: start; }
+  .in { background: var(--surface-2); color: var(--ink); padding: 9px 11px; border-radius: 12px 12px 12px 4px; max-width: 85%; }
+  .out { justify-self: end; background: var(--indigo); color: var(--night-text); padding: 9px 11px; border-radius: 12px 12px 4px 12px; max-width: 85%; }
+  .p-input { margin: 0 10px 14px; height: 36px; border: 1px solid var(--border); border-radius: 18px; }
+</style>

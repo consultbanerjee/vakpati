@@ -1,0 +1,5 @@
+---
+import { statusLabel } from "../data/products";
+const { status, label } = Astro.props;
+---
+<span class={`pill ${status}`}>{label ?? statusLabel[status]}</span>

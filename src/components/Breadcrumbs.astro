@@ -1,0 +1,12 @@
+---
+import Icon from "./Icon.astro";
+const { items } = Astro.props; // [{name, href?}]
+---
+<nav class="crumbs container" aria-label="Breadcrumb"><ol>
+  {items.map((it: any, i: number) => (
+    <li>
+      {i > 0 && <Icon name="chevron-right" />}
+      {i === items.length - 1 ? <span aria-current="page">{it.name}</span> : it.href ? <a href={it.href}>{it.name}</a> : <span>{it.name}</span>}
+    </li>
+  ))}
+</ol></nav>

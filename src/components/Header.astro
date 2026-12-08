@@ -1,0 +1,109 @@
+---
+import Logo from "./Logo.astro";
+import Icon from "./Icon.astro";
+import Pill from "./Pill.astro";
+import { products } from "../data/products";
+import { site } from "../data/site";
+const path = Astro.url.pathname;
+const nav = [["Pricing", "/pricing/"], ["Security", "/security/"], ["About", "/about/"], ["Contact", "/contact/"]];
+const inProducts = path.startsWith("/products/");
+---
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <Logo />
+    <nav class="nav-desktop" aria-label="Primary">
+      <ul class="plain nav-list">
+        <li>
+          <button type="button" class="nav-item nav-btn" popovertarget="products-pop" aria-current={inProducts ? "page" : undefined}>Products <Icon name="chevron-down" class="chev" /></button>
+          <a class="nav-item no-pop" href="/products/" aria-current={inProducts ? "page" : undefined}>Products</a>
+          <div id="products-pop" popover class="pop pop-products">
+            <ul class="plain pop-grid">
+              {products.map((p) => (
+                <li><a class="pop-link" href={`/products/${p.slug}/`} aria-current={path === `/products/${p.slug}/` ? "page" : undefined}>
+                  <span class="pl-top"><span class="pl-name">{p.name}</span><Pill status={p.status} /></span>
+                  <span class="pl-line">{p.menuLine}</span>
+                </a></li>
+              ))}
+            </ul>
+            <a class="link-arrow pop-all" href="/products/">All products <Icon name="arrow-right" /></a>
+          </div>
+        </li>
+        {nav.map(([n, h]) => <li><a class="nav-item" href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
+      </ul>
+      <a class="login" href={site.loginUrl} rel="noopener">Log in</a>
+      <a class="btn btn-primary btn-sm" href="/contact/#demo">Book a demo</a>
+    </nav>
+    <div class="nav-mobile">
+      <a class="btn btn-primary btn-sm demo-m" href="/contact/#demo">Book a demo</a>
+      <button type="button" class="menu-btn" popovertarget="site-menu" aria-label="Menu"><Icon name="menu" /><span class="menu-word" aria-hidden="true">Menu</span></button>
+      <a class="menu-btn no-pop" href="#footer-nav" aria-label="Menu"><Icon name="menu" /><span class="menu-word" aria-hidden="true">Menu</span></a>
+    </div>
+  </div>
+</header>
+<div id="site-menu" popover class="pop pop-menu">
+  <nav aria-label="Menu">
+    <p class="m-head">Products</p>
+    <ul class="plain m-list m-sub">
+      {products.map((p) => <li><a href={`/products/${p.slug}/`}><span>{p.name}</span><Pill status={p.status} /></a></li>)}
+      <li><a href="/products/">All products</a></li>
+    </ul>
+    <ul class="plain m-list">
+      {nav.map(([n, h]) => <li><a href={h} aria-current={path === h ? "page" : undefined}>{n}</a></li>)}
+    </ul>
+    <div class="m-btns">
+      <a class="btn btn-secondary" href={site.loginUrl} rel="noopener">Log in</a>
+      <a class="btn btn-primary" href="/contact/#demo">Book a demo</a>
+    </div>
+    <button type="button" class="btn btn-secondary m-close" popovertarget="site-menu" popovertargetaction="hide">Close menu</button>
+  </nav>
+</div>
+<style>
+  .site-header { position: sticky; top: 0; z-index: 10; height: var(--header-h); background: var(--paper); border-bottom: 1px solid var(--border); }
+  .bar { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+  .nav-desktop { display: flex; align-items: center; gap: 1.25rem; height: 100%; }
+  .nav-list { display: flex; align-items: stretch; height: 100%; }
+  .nav-list > li { display: flex; }
+  .nav-item { display: inline-flex; align-items: center; gap: .25rem; padding: 0 .75rem; height: 100%; font: 500 .9375rem/1 var(--font-ui); color: var(--ink); text-decoration: none; background: none; border: 0; cursor: pointer; position: relative; }
+  .nav-item:hover { color: var(--link); }
+  .nav-item[aria-current]::after { content: ""; position: absolute; left: .75rem; right: .75rem; bottom: calc(50% - 1.2rem); height: 2px; background: var(--indigo); }
+  .nav-item :global(.chev) { width: 16px; height: 16px; transition: transform var(--dur) var(--ease); }
+  .login { font: 500 .9375rem/1 var(--font-ui); color: var(--ink); text-decoration: none; padding: .75rem .25rem; }
+  .login:hover { color: var(--link); text-decoration: underline; }
+  .btn-sm { min-height: 2.5rem; padding: 0 1rem; font-size: .9375rem; white-space: nowrap; }
+  .nav-mobile { display: flex; align-items: center; gap: .5rem; }
+  .menu-btn { display: inline-flex; align-items: center; justify-content: center; gap: .375rem; min-width: 48px; height: 48px; padding: 0 .5rem; border: 0; background: none; color: var(--ink); font: 500 .9375rem/1 var(--font-ui); cursor: pointer; text-decoration: none; border-radius: var(--r-btn); }
+  .menu-btn:hover { background: var(--surface-2); }
+  .menu-word { display: none; }
+  @media (min-width: 30em) { .menu-word { display: inline; } }
+  @media (max-width: 22.99em) { .demo-m { display: none; } }
+  @media (min-width: 64em) { .nav-mobile, .pop-menu { display: none !important; } }
+  @media (max-width: 63.99em) { .nav-desktop { display: none; } }
+  .no-pop { display: none !important; }
+
+  .pop { position: fixed; margin: 0; border: 1px solid var(--border); background: var(--paper); color: var(--ink-2); box-shadow: var(--sh-2); overflow: auto; overscroll-behavior: contain; padding: var(--s4); }
+  .pop::backdrop { background: rgb(14 21 38 / .3); }
+  .pop-products { inset: calc(var(--header-h) + .5rem) auto auto 50%; translate: -50% 0; width: min(40rem, 100vw - 2 * var(--gutter)); border-radius: var(--r-card); max-height: calc(100dvh - var(--header-h) - 1.5rem); padding: var(--s5); }
+  .pop-products::backdrop { background: transparent; }
+  .pop-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .pop-link { display: block; padding: .875rem 1rem; border-radius: var(--r-btn); text-decoration: none; color: var(--ink-2); }
+  .pop-link:hover { background: var(--surface); }
+  .pl-top { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
+  .pl-name { font: 600 1rem/1.3 var(--font-ui); color: var(--ink); }
+  .pl-line { display: block; font-size: var(--t-sm); color: var(--muted); margin-top: .25rem; }
+  .pop-all { margin: var(--s4) 0 0 1rem; }
+  .pop-menu { inset: var(--header-h) 0 auto 0; width: auto; max-height: calc(100dvh - var(--header-h)); border-width: 0 0 1px; border-radius: 0 0 var(--r-frame) var(--r-frame); padding: var(--s4) var(--gutter) var(--s6); }
+  @media (min-width: 45em) { .pop-menu { inset: var(--header-h) 0 auto auto; width: 24rem; border-width: 0 0 1px 1px; border-radius: 0 0 0 var(--r-frame); } }
+  .m-head { font: 600 var(--t-xs)/1.3 var(--font-ui); letter-spacing: .08em; text-transform: uppercase; color: var(--gold-text); padding: .5rem 0; }
+  .m-list a { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 48px; color: var(--ink); text-decoration: none; font-weight: 500; border-bottom: 1px solid var(--border); }
+  .m-sub a { padding-left: 1rem; }
+  .m-list a:hover { color: var(--link); }
+  .m-list + .m-list { margin-top: .5rem; }
+  .m-btns { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: var(--s5); }
+  .m-close { width: 100%; margin-top: .75rem; }
+  @supports not selector(:popover-open) {
+    [popover] { display: none; }
+    .nav-btn, button.menu-btn { display: none !important; }
+    .no-pop { display: inline-flex !important; }
+  }
+</style>

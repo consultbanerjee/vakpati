@@ -1,0 +1,7 @@
+---
+import Icon from "./Icon.astro";
+const { items, cols = 3 } = Astro.props; // [icon, title, text]
+---
+<div class={`grid ${cols === 3 ? "grid-3" : "grid-2"}`}>
+  {items.map(([ic, t, d]: string[]) => <div class="card">{ic && <div class="ic"><Icon name={ic} /></div>}<h3>{t}</h3><p set:html={d} /></div>)}
+</div>
