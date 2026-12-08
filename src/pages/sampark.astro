@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHead from "../components/SectionHead.astro";
+import Icon from "../components/Icon.astro";
+import Mock from "../components/Mock.astro";
+import Faq from "../components/Faq.astro";
+import { samparkApps } from "../data/sections";
+import { site } from "../data/site";
+import { faqLd } from "../data/ld";
+const notify = "mailto:info@vakpatilabs.com?subject=Tell%20me%20when%20Sampark%20is%20ready&body=Name%3A%20%0D%0AI%20will%20use%20Sampark%20on%20(web%2C%20PC%2C%20Mac%2C%20phone%2C%20tablet)%3A%20%0D%0A";
+const anyReady = samparkApps.some((a) => a.url);
+const features = [
+  ["chat", "Simple chat", "One-to-one messages that arrive, get read and get answered. Nothing else in the way."],
+  ["file", "Share files", "Send documents, photos and PDFs to the person you are talking to."],
+  ["eye", "No ads, no clutter", "No advertisements, no forwarded noise, no broadcasts, no status feed."],
+  ["lock", "Private by design", "Your conversations are between you and the person you are talking to."],
+  ["swap", "One account, every device", "Start on your phone, continue on your computer. Your chats follow you."],
+  ["users", "For everyone", "Family, friends, colleagues, clients - anyone you want to talk to."],
+];
+const faq = [
+  { q: "Is Sampark really free?", a: "Yes. Sampark is free to use, with no subscription and no advertisements." },
+  { q: "When can I use it?", a: "Sampark is being built now. Write to us and we will tell you the day it is ready for your device." },
+  { q: "Which devices will it work on?", a: "In any web browser, and as an app for Windows PCs, Macs, Android phones and tablets, iPhones and iPads." },
+  { q: "Do I need Vakpati to use Sampark?", a: "No. Sampark stands on its own and anyone can use it. Offices that use Vakpati will be able to reach their clients on Sampark too." },
+];
+const crumbs = [{ name: "Home", href: "/" }, { name: "Sampark" }];
+---
+<BaseLayout title="Sampark — Free, simple chat from Vakpati Labs" description="Sampark is a free chat app from Vakpati Labs. Simple one-to-one chat and file sharing, with no ads and no clutter. Use it online or on your computer, phone or tablet." crumbs={crumbs} extraLd={[faqLd("/sampark/", faq)]}>
+  <section class="hero">
+    <div class="container split">
+      <div class="hero-text">
+        <p class="eyebrow"><span lang="hi" class="deva">संपर्क</span><span>· Sampark</span> <span class="pill live">Free</span></p>
+        <h1 class="hero-h1">Simple chat, <mark class="hl">the way it used to be.</mark></h1>
+        <p class="lead">Sampark is a free chat app from Vakpati Labs. Talk to the people who matter and share files with them, without ads, forwards or clutter. Use it online, or install it on your computer, phone or tablet.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#get">{anyReady ? "Get Sampark" : "See where it will run"} <Icon name="arrow-right" /></a>
+          <a class="btn btn-secondary" href={notify}>Tell me when it is ready</a>
+        </div>
+        <p class="meta-line">Free · No ads · Web, PC, Mac, phone and tablet</p>
+      </div>
+      <Mock kind="phone" />
+    </div>
+  </section>
+
+  <section class="section bg-surface" id="get">
+    <div class="container">
+      <SectionHead eyebrow="Get Sampark" title="Use it online, or download it." lead={anyReady ? "Pick your device." : "Sampark is being built. Each version will appear here as it becomes ready."} />
+      <div class="grid grid-3">
+        {samparkApps.map((a) => (
+          <article class="card app">
+            <div class="ic"><Icon name={a.icon} /></div>
+            <h3>{a.name}</h3>
+            <p>{a.note}</p>
+            {a.url
+              ? <p class="mt-4"><a class="btn btn-primary" href={a.url} rel="noopener">{a.id === "web" ? "Open Sampark" : "Download"} <Icon name={a.id === "web" ? "arrow-right" : "download"} /></a></p>
+              : <p class="mt-4"><span class="pill soon">Coming soon</span></p>}
+          </article>
+        ))}
+      </div>
+      {!anyReady && <p class="mt-6"><a class="link-arrow" href={notify}>Tell me when Sampark is ready <Icon name="arrow-right" /></a></p>}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionHead eyebrow="Why Sampark" title="Everything a chat needs. Nothing it does not." />
+      <div class="grid grid-3">
+        {features.map(([i, t, d]) => (
+          <article class="card">
+            <div class="ic"><Icon name={i} /></div>
+            <h3>{t}</h3>
+            <p>{d}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section bg-surface">
+    <div class="container">
+      <SectionHead eyebrow="FAQ" title="Questions about Sampark" />
+      <Faq items={faq} name="faq-sampark" />
+    </div>
+  </section>
+</BaseLayout>
+<style>
+  .app h3 { margin-top: var(--s3); }
+  .meta-line .pill, .eyebrow .pill { margin-left: .5rem; vertical-align: middle; }
+</style>

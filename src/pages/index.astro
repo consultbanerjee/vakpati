@@ -6,11 +6,11 @@ import Orbit from "../components/Orbit.astro";
 import Mock from "../components/Mock.astro";
 import CtaBand from "../components/CtaBand.astro";
 import { stats, statsNote } from "../data/stats";
-import { spotlight, sections, replaces } from "../data/sections";
+import { spotlight, sections, replaces, label } from "../data/sections";
 import { vakpatiLd } from "../data/ld";
-const [medha, sampark] = spotlight;
+const [ai] = spotlight;
 const pillars = [
-  ["shield", "Hosted in India", "Vakpati's servers and nightly backups are in India; your documents stay in your firm's own Google Drive."],
+  ["shield", "Hosted in India", "Vakpati's servers and nightly backups are in India; your documents stay in your firm's own cloud drive."],
   ["lock", "Separate firms, separate data", "Each firm is walled off from every other, with role-based access inside the firm."],
   ["eye", "Nothing happens unseen", "A full audit trail, and no court passwords stored."],
 ];
@@ -52,11 +52,11 @@ const pillars = [
     <div class="container split">
       <div>
         <span class="rule" aria-hidden="true"></span>
-        <p class="eyebrow">{medha.name} · {medha.fn}</p>
-        <h2>{medha.tagline}</h2>
-        <p class="lead">{medha.short}</p>
-        <ul class="plain checks">{medha.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
-        <div class="actions"><a class="btn btn-gold" href="/vakpati/#medha">Meet Medha <Icon name="arrow-right" /></a></div>
+        <p class="eyebrow">Vakpati · {ai.fn}</p>
+        <h2>{ai.tagline}</h2>
+        <p class="lead">{ai.short}</p>
+        <ul class="plain checks">{ai.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
+        <div class="actions"><a class="btn btn-gold" href="/vakpati/#ai-research">See AI research <Icon name="arrow-right" /></a></div>
       </div>
       <Mock kind="chat" />
     </div>
@@ -67,10 +67,11 @@ const pillars = [
       <Mock kind="phone" />
       <div>
         <span class="rule" aria-hidden="true"></span>
-        <p class="eyebrow">{sampark.name} · {sampark.fn}</p>
-        <h2>{sampark.tagline}</h2>
-        <ul class="plain checks">{sampark.points.map((p) => <li><Icon name="check" />{p}</li>)}</ul>
-        <p class="mt-6"><a class="link-arrow" href="/vakpati/#sampark">More about Sampark <Icon name="arrow-right" /></a></p>
+        <p class="eyebrow">Free from Vakpati Labs · <span lang="hi" class="deva">संपर्क</span> Sampark</p>
+        <h2>Simple chat, the way it used to be.</h2>
+        <p class="lead">Sampark is a free chat app for everyone. Use it online, or install it on your computer, phone or tablet.</p>
+        <ul class="plain checks"><li><Icon name="check" />One-to-one chat and file sharing.</li><li><Icon name="check" />No ads, no broadcasts, no clutter.</li><li><Icon name="check" />Free to use, now and later.</li></ul>
+        <p class="mt-6"><a class="link-arrow" href="/sampark/">About Sampark <Icon name="arrow-right" /></a></p>
       </div>
     </div>
   </section>
@@ -82,7 +83,7 @@ const pillars = [
         {sections.map((s) => (
           <article class="card linked">
             <div class="ic"><Icon name={s.icon} /></div>
-            <h3><a class="stretch" href={`/vakpati/#${s.id}`}>{s.name} · {s.fn}</a></h3>
+            <h3><a class="stretch" href={`/vakpati/#${s.id}`}>{label(s)}</a></h3>
             <p class="tagline-b">{s.tagline}</p>
             <p>{s.short}</p>
           </article>
