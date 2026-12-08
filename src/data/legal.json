@@ -1,7 +1,7 @@
 {
  "privacy": {
   "title": "Privacy Policy",
-  "intro": "This policy explains what personal data Vakpati Labs collects, why, how long we keep it, who we share it with and what rights you have. It covers the website vakpatilabs.com and our Services, including the eOffice web application and Android app, Vakpati, Judgment Search and Sampark. It is published under the Information Technology Act, 2000 and the rules made under it, and the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;).",
+  "intro": "This policy explains what personal data Vakpati Labs collects, why, how long we keep it, who we share it with and what rights you have. It covers the website vakpatilabs.com and our Services, including the Vakpati web application and Android app and its sections, such as Medha (AI research) and Sampark (chat). It is published under the Information Technology Act, 2000 and the rules made under it, and the Digital Personal Data Protection Act, 2023 (&quot;DPDP Act&quot;).",
   "sections": [
    {
     "n": "1",
@@ -12,13 +12,13 @@
    {
     "n": "2",
     "title": "Our two roles",
-    "html": "<ul>\n<li><em>Your account data.</em> When you sign up, pay us or write to us, we decide how that data is used. We are responsible for it.</li>\n<li><em>Your firm&#39;s matter data.</em> When a firm uses eOffice, it stores information about its own clients, matters and staff. The firm decides what is stored and why. For that data the firm is the Data Fiduciary and we act only as its Data Processor, on its instructions. If you are a client of a firm that uses eOffice, please contact that firm first about your data.</li>\n</ul>\n",
+    "html": "<ul>\n<li><em>Your account data.</em> When you sign up, pay us or write to us, we decide how that data is used. We are responsible for it.</li>\n<li><em>Your firm&#39;s matter data.</em> When a firm uses Vakpati, it stores information about its own clients, matters and staff. The firm decides what is stored and why. For that data the firm is the Data Fiduciary and we act only as its Data Processor, on its instructions. If you are a client of a firm that uses Vakpati, please contact that firm first about your data.</li>\n</ul>\n",
     "id": "our-two-roles"
    },
    {
     "n": "3",
     "title": "What we collect",
-    "html": "<ul>\n<li><em>Account details:</em> name, email address, phone number, firm or chamber name, role, city and login credentials.</li>\n<li><em>Billing details:</em> billing name and address, GSTIN if you give it, plan, invoices and payment status. Payments are handled by our payment gateway; we do not receive or store your full card number, CVV, UPI PIN or net-banking password.</li>\n<li><em>Content you put into the Services:</em> matters, parties, dates, diary entries, documents, drafts, invoices, messages and the questions you ask Vakpati.</li>\n<li><em>Usage and device data:</em> IP address, device and browser type, pages or screens used, dates and times, and error and security logs.</li>\n<li><em>Communications:</em> emails and messages you send us, and our replies.</li>\n<li><em>Court data:</em> case numbers you link, and public court records fetched for them.\nWe do not ask for, and do not store, your court e-filing passwords.</li>\n</ul>\n",
+    "html": "<ul>\n<li><em>Account details:</em> name, email address, phone number, firm or chamber name, role, city and login credentials.</li>\n<li><em>Billing details:</em> billing name and address, GSTIN if you give it, plan, invoices and payment status. Payments are handled by our payment gateway; we do not receive or store your full card number, CVV, UPI PIN or net-banking password.</li>\n<li><em>Content you put into the Services:</em> matters, parties, dates, diary entries, documents, drafts, invoices, messages and the questions you ask Medha.</li>\n<li><em>Usage and device data:</em> IP address, device and browser type, pages or screens used, dates and times, and error and security logs.</li>\n<li><em>Communications:</em> emails and messages you send us, and our replies.</li>\n<li><em>Court data:</em> case numbers you link, and public court records fetched for them.\nWe do not ask for, and do not store, your court e-filing passwords.</li>\n</ul>\n",
     "id": "what-we-collect"
    },
    {
@@ -30,7 +30,7 @@
    {
     "n": "5",
     "title": "Cookies in the applications",
-    "html": "<p>The eOffice application uses only the cookies or local storage needed to keep you signed in and to keep the service secure. We do not use advertising cookies.</p>\n",
+    "html": "<p>The Vakpati application uses only the cookies or local storage needed to keep you signed in and to keep the service secure. We do not use advertising cookies.</p>\n",
     "id": "cookies-in-the-applications"
    },
    {
@@ -48,7 +48,7 @@
    {
     "n": "8",
     "title": "AI features",
-    "html": "<p>When you use Vakpati or the AI drafting desk, the text needed for that request (your question and the relevant passages or documents) is sent to our AI model provider to generate the response. Do not put more personal data into a prompt than the task needs. AI output can be wrong and must be checked by a qualified advocate.</p>\n",
+    "html": "<p>When you use Medha or the drafting features, the text needed for that request (your question and the relevant passages or documents) is sent to our AI model provider to generate the response. Do not put more personal data into a prompt than the task needs. AI output can be wrong and must be checked by a qualified advocate.</p>\n",
     "id": "ai-features"
    },
    {
@@ -60,7 +60,7 @@
    {
     "n": "10",
     "title": "Where data is stored",
-    "html": "<p>The eOffice application servers, databases and their nightly backups are located in India. Some of the providers in clause 9 (for example, AI model, messaging, email and file-storage providers) may process data on servers outside India. We transfer personal data outside India only as permitted by the DPDP Act and other Indian law, and only to the extent needed to provide the Services.</p>\n",
+    "html": "<p>The Vakpati application servers, databases and their nightly backups are located in India. Some of the providers in clause 9 (for example, AI model, messaging, email and file-storage providers) may process data on servers outside India. We transfer personal data outside India only as permitted by the DPDP Act and other Indian law, and only to the extent needed to provide the Services.</p>\n",
     "id": "where-data-is-stored"
    },
    {
@@ -109,7 +109,7 @@
  },
  "terms": {
   "title": "Terms of Service",
-  "intro": "These terms are an agreement between you and Vakpati Labs. They apply when you visit vakpatilabs.com or use eOffice, Vakpati, Judgment Search or Sampark (the &quot;Services&quot;). By creating an account, starting a trial, paying for a plan or using the Services, you accept these terms. If you accept them for a firm, you confirm that you have authority to do so, and &quot;you&quot; includes that firm. These terms are an electronic record under the Information Technology Act, 2000 and need no physical signature.",
+  "intro": "These terms are an agreement between you and Vakpati Labs. They apply when you visit vakpatilabs.com or use Vakpati, including Medha and Sampark (the &quot;Services&quot;). By creating an account, starting a trial, paying for a plan or using the Services, you accept these terms. If you accept them for a firm, you confirm that you have authority to do so, and &quot;you&quot; includes that firm. These terms are an electronic record under the Information Technology Act, 2000 and need no physical signature.",
   "sections": [
    {
     "n": "1",
@@ -132,7 +132,7 @@
    {
     "n": "4",
     "title": "Free trial",
-    "html": "<p>New firms get a 7-day free trial of eOffice. Nothing is charged during the trial. If you do not choose a paid plan, access ends when the trial ends and trial data is deleted 30 days later.</p>\n",
+    "html": "<p>New firms get a 7-day free trial of Vakpati. Nothing is charged during the trial. If you do not choose a paid plan, access ends when the trial ends and trial data is deleted 30 days later.</p>\n",
     "id": "free-trial"
    },
    {
@@ -180,7 +180,7 @@
    {
     "n": "12",
     "title": "AI features",
-    "html": "<p>Vakpati and the AI drafting desk produce output automatically. Output may be inaccurate, incomplete or out of date; a citation may be wrong; an overruling check may miss a later judgment. AI output is not legal advice. You must review and verify all output, and read the judgments relied on, before using it. You are responsible for how you use it.</p>\n",
+    "html": "<p>Medha and the drafting features produce output automatically. Output may be inaccurate, incomplete or out of date; a citation may be wrong; an overruling check may miss a later judgment. AI output is not legal advice. You must review and verify all output, and read the judgments relied on, before using it. You are responsible for how you use it.</p>\n",
     "id": "ai-features"
    },
    {
@@ -204,7 +204,7 @@
    {
     "n": "16",
     "title": "Our intellectual property",
-    "html": "<p>The Services, including software, design, text and the names and logos &quot;Vakpati&quot;, &quot;Vakpati Labs&quot; and &quot;Sampark&quot;, belong to Vakpati Labs or its licensors. We give you a limited, non-exclusive, non-transferable right to use the Services during your plan. You may not copy, modify, reverse-engineer or sub-license them except as the law allows. If you send us suggestions, we may use them without obligation.</p>\n",
+    "html": "<p>The Services, including software, design, text and the names and logos &quot;Vakpati&quot;, &quot;Medha&quot;, &quot;Sampark&quot; and &quot;Vakpati Labs&quot;, belong to Vakpati Labs or its licensors. We give you a limited, non-exclusive, non-transferable right to use the Services during your plan. You may not copy, modify, reverse-engineer or sub-license them except as the law allows. If you send us suggestions, we may use them without obligation.</p>\n",
     "id": "our-intellectual-property"
    },
    {
@@ -276,7 +276,7 @@
    {
     "n": "1",
     "title": "Free trial",
-    "html": "<p>Every eOffice plan starts with a 7-day free trial. Nothing is charged during the trial, so there is nothing to refund. If you do not choose a paid plan, access ends when the trial ends.</p>\n",
+    "html": "<p>Every Vakpati plan starts with a 7-day free trial. Nothing is charged during the trial, so there is nothing to refund. If you do not choose a paid plan, access ends when the trial ends.</p>\n",
     "id": "free-trial"
    },
    {
@@ -360,7 +360,7 @@
    {
     "n": "3",
     "title": "Where you can use it",
-    "html": "<p>eOffice runs in a web browser on a computer, tablet or phone with an internet connection. An Android app will be available through Google Play when it is listed. Services are offered to customers in India.</p>\n",
+    "html": "<p>Vakpati runs in a web browser on a computer, tablet or phone with an internet connection. An Android app will be available through Google Play when it is listed. Services are offered to customers in India.</p>\n",
     "id": "where-you-can-use-it"
    },
    {
@@ -391,18 +391,18 @@
  },
  "account-deletion": {
   "title": "Delete your account and data",
-  "intro": "This page explains how to delete your account and data in the apps and services of <strong>Vakpati Labs</strong>: <strong>eOffice</strong> (web and Android) and <strong>Sampark</strong>. You do not need to install or open the app to make a request.",
+  "intro": "This page explains how to delete your account and data in the apps and services of <strong>Vakpati Labs</strong>: <strong>Vakpati</strong> (web and Android), including <strong>Sampark</strong>. You do not need to install or open the app to make a request.",
   "sections": [
    {
     "n": "1",
     "title": "How to request deletion",
-    "html": "<ol>\n<li>Send an email to <strong><a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a></strong> from the email address registered on your account. <a class=\"btn btn-primary btn-inline\" href=\"mailto:info@vakpatilabs.com?subject=Account%20deletion%20request&body=Registered%20email%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0AProduct%20(eOffice%20or%20Sampark)%3A%20%0D%0ADelete%20(whole%20account%20or%20specific%20data)%3A%20%0D%0A\">Email a deletion request</a></li>\n<li>Use the subject <strong>&quot;Account deletion request&quot;</strong> and tell us your firm or chamber name and which product you use.</li>\n<li>We confirm that the request is yours, by replying to your registered email address.</li>\n<li>We delete the account and confirm by email when it is done.</li>\n</ol>\n<p>If the app shows a &quot;Delete account&quot; option in Settings, you can use that instead; the result is the same.</p>\n",
+    "html": "<ol>\n<li>Send an email to <strong><a href=\"mailto:info@vakpatilabs.com\">info@vakpatilabs.com</a></strong> from the email address registered on your account. <a class=\"btn btn-primary btn-inline\" href=\"mailto:info@vakpatilabs.com?subject=Account%20deletion%20request&body=Registered%20email%3A%20%0D%0AFirm%20or%20chamber%3A%20%0D%0AProduct%20(Vakpati%20or%20Sampark)%3A%20%0D%0ADelete%20(whole%20account%20or%20specific%20data)%3A%20%0D%0A\">Email a deletion request</a></li>\n<li>Use the subject <strong>&quot;Account deletion request&quot;</strong> and tell us your firm or chamber name and which product you use.</li>\n<li>We confirm that the request is yours, by replying to your registered email address.</li>\n<li>We delete the account and confirm by email when it is done.</li>\n</ol>\n<p>If the app shows a &quot;Delete account&quot; option in Settings, you can use that instead; the result is the same.</p>\n",
     "id": "how-to-request-deletion"
    },
    {
     "n": "2",
     "title": "What is deleted",
-    "html": "<p>Your user profile and login; your firm&#39;s workspace, including matters, parties, diary entries, tasks, drafts and invoices you created; messages; Vakpati questions and answers; stored tokens that connect third-party services; and your notification settings.</p>\n",
+    "html": "<p>Your user profile and login; your firm&#39;s workspace, including matters, parties, diary entries, tasks, drafts and invoices you created; messages; Medha questions and answers; stored tokens that connect third-party services; and your notification settings.</p>\n",
     "id": "what-is-deleted"
    },
    {
@@ -462,7 +462,7 @@
    {
     "n": "3",
     "title": "AI output must be verified",
-    "html": "<p>Vakpati and the AI drafting desk generate text automatically. The output may be inaccurate, incomplete or out of date, may cite a judgment wrongly, and may fail to notice that a judgment has been overruled, modified or distinguished. It is a starting point for a qualified advocate, who must read the sources and verify every proposition, citation and draft before relying on it or filing it.</p>\n",
+    "html": "<p>Medha and the drafting features generate text automatically. The output may be inaccurate, incomplete or out of date, may cite a judgment wrongly, and may fail to notice that a judgment has been overruled, modified or distinguished. It is a starting point for a qualified advocate, who must read the sources and verify every proposition, citation and draft before relying on it or filing it.</p>\n",
     "id": "ai-output-must-be-verified"
    },
    {
