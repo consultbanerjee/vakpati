@@ -6,7 +6,7 @@ export const site = {
   // Fill when available. Empty string = not rendered anywhere (UI and JSON-LD).
   legalName: "", cin: "", gstin: "", street: "", postalCode: "", phone: "", whatsapp: "+91 84200 69731",
   grievanceOfficerName: "",
-  loginUrl: "https://portal.kclegal.us/app/",
+  loginUrl: "https://app.vakpatilabs.com/app/",
   playUrl: "",
   statsAsOf: "December 2026",
   legalUpdated: "2026-12-08",
